@@ -1,4 +1,16 @@
-# Welcome to the lambda wiki!
+### Welcome to the lambda wiki!
 
-Before you do anything else, please read the [Frequently Asked Questions](https://github.com/seqan/lambda/wiki/Frequently-Asked-Questions).
+  * [[Frequently Asked Questions]] -- read these before you do anything else!
+  * [[Changelog]] -- see what changed in which version.
+  * [[Building from source]] -- help on compiling lambda (selft-built versions are usually faster!)
+  * [[Pre-built database indexes]] -- depending on your computing power and internet speed it might be faster download than to index yourself.
 
+### Staying up to date
+
+There is a lambda-users mailinglist which is used to inform about new versions. If you would like to subscribe, please contact me (see below). The traffic really is very low, you will receive on average less then one e-mail per month.
+
+### Contact
+
+If you have any questions, feel free to contact:
+  * [Hannes Hauswedell](mailto:hannes.hauswedell æ fu-berlin.de) regarding lambda
+  * [seqan-dev](mailto:seqan-dev æ lists.fu-berlin.de) regarding the SeqAn library
