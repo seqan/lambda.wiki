@@ -1,7 +1,9 @@
 ### Getting the source
 
 Either download the source from the [releases] (https://github.com/seqan/lambda/releases) page as `lambda-vX.Y.Z.tar.gz` or check out the master branch with git:
-  % git clone https://github.com/seqan/lambda.git
+```
+   % git clone https://github.com/seqan/lambda.git
+```
 
 The latest master branch is not always guaranteed to build, although I do my best to prevent breakage.
 
