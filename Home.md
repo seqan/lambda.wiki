@@ -4,7 +4,8 @@
   * [[Changelog]] -- history of new features and resolved bugs.
   * [[Building from source]] -- help on compiling lambda (selft-built versions are usually faster!)
   * [[Pre-built database indexes]] -- depending on your computing power and internet speed it might be faster download than to index yourself.
-  * [[Tuning]] -- change parameters to increase speed and/or sensitivity.
+  * [[Memory]] -- how much memory Lambda needs and how to influence this.
+  * [[Speed]] -- expected speed-ups and how to increase speed.
 
 ### Staying up to date
 
