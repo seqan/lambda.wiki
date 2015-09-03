@@ -9,7 +9,7 @@
 
 ### Staying up to date
 
-There is a lambda-users [mailinglist](https://lists.fu-berlin.de/listinfo/lambda-users)  which is used to inform about new versions. If you would like to subscribe just click the linka and enter your address or contact me (see below). The traffic really is very low, you will receive on average less then one e-mail per month.
+There is a lambda-users [mailinglist](https://lists.fu-berlin.de/listinfo/lambda-users)  which is used to inform about new versions. If you would like to subscribe just click the link and enter your address or contact me (see below). The traffic really is very low, you will receive on average less then one e-mail per month.
 
 ### Contact
 
