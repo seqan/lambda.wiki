@@ -1,6 +1,7 @@
 ### Welcome to the lambda wiki!
 
   * [[Frequently Asked Questions]] -- read these before you do anything else!
+  * [[Example command lines]] -- some examples that explain the options in an obvious way.
   * [[Changelog]] -- history of new features and resolved bugs.
   * [[Building from source]] -- help on compiling lambda (selft-built versions are usually faster!)
   * [[Pre-built database indexes]] -- depending on your computing power and internet speed it might be faster download than to index yourself.
