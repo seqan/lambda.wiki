@@ -1,12 +1,11 @@
 ### Welcome to the lambda wiki!
 
-  * [[Frequently Asked Questions]] -- read these before you do anything else!
-  * [[Example command lines]] -- some examples that explain the options in an obvious way.
+  * [[FAQ|Frequently Asked Questions]] -- read these before you do anything else!
+  * [[Examples|Example command lines]] -- some examples that explain the options in an obvious way.
+  * [[Indexes|Pre-built database indexes]] -- pre-built indexes ready for download!
+  * [[Tuning|Tuning]] -- advanced options and optimization instructions.
+  * [[Building|Building from source]] -- help on compiling Lambda.
   * [[Changelog]] -- history of new features and resolved bugs.
-  * [[Building from source]] -- help on compiling lambda (selft-built versions are usually faster!)
-  * [[Pre-built database indexes]] -- depending on your computing power and internet speed it might be faster download than to index yourself.
-  * [[Memory]] -- how much memory Lambda needs and how to influence this.
-  * [[Speed]] -- expected speed-ups and how to increase speed.
 
 ### Staying up to date
 
