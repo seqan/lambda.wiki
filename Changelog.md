@@ -1,5 +1,19 @@
 ## Version 0.9.0 [2015/09/04]
 
+### new features
+
+  - ported to SeqAn 2.0 bringing in lots of smaller changes ([#1](/seqan/lambda/issues/1))
+  - support for column reordering and more columns in tabular output ([#2](/seqan/lambda/issues/2))
+  - gzipped and bzipped input and output files supported ([#19](/seqan/lambda/issues/19))
+  - some checks are performed on input data to detect wrong alphabets ([#21](/seqan/lambda/issues/21))
+
+### compatibility
+  - previously generated indexes are unfortunately **not compatible** with 0.9.*
+
+### changes in command line interface
+
+  - hide most options by default (visible again with ``--full-help``)
+
 ### bug-fixes and minor changes
 
   - error in man-page ([#5](/seqan/lambda/issues/5))
@@ -8,20 +22,6 @@
   - parameter for number of matches not working ([#13](/seqan/lambda/issues/13))
   - crash when putative duplicates heuristic is turned off ([#22](/seqan/lambda/issues/22))
   - many small improvements to BlastIO
-
-### changes in command line interface
-
-  - hide most options by default (visible again with ``--full-help``)
-
-### new features
-
-  - ported to SeqAn 2.0 bringing in lots of smaller changes ([#1](/seqan/lambda/issues/1))
-  - gzipped and bzipped input and output files supported ([#19](/seqan/lambda/issues/19))
-  - support for column reordering and more columns in tabular output ([#2](/seqan/lambda/issues/2))
-  - some checks are performed on input data to detect wrong alphabets ([#21](/seqan/lambda/issues/21))
-
-### compatibility
-  - previously generated indexes are unfortunately **not compatible** with 0.9.*
 
 ## Version 0.4.7 [2014/12/12]
 
