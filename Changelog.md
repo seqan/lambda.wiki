@@ -17,6 +17,7 @@
 
   - ported to SeqAn 2.0 bringing in lots of smaller changes ([#1](/seqan/lambda/issues/1))
   - gzipped and bzipped input and output files supported ([#19](/seqan/lambda/issues/19))
+  - support for column reordering and more columns in tabular output ([#2](/seqan/lambda/issues/2))
   - some checks are performed on input data to detect wrong alphabets ([#21](/seqan/lambda/issues/21))
 
 ### compatibility
