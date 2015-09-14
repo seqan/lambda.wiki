@@ -38,3 +38,5 @@ LAMBDA_NATIVE_BUILD | Deactivating this will disable CPU-specific optimization, 
 LAMBDA_STATIC_BUILD | Activate to include all libs in the binary. This will result in a bigger binary but in return work on different *software* than the one you are building from (e.g. compiler and OS version). | off
 
 To build **portable binaries** of Lambda, deactivate native builds and activate static builds, i.e. pass `-DLAMBDA_NATIVE_BUILD=0 -DLAMBDA_STATIC_BUILD=1` to cmake.
+
+Please note that it is [not possible](https://developer.apple.com/library/mac/qa/qa1118/_index.html) to build static binaries on Mac OS X so setting the last Flag has no effect there.
