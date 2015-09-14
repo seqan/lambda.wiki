@@ -27,6 +27,8 @@ Other platforms are currently not a priority, but I do accept patches if they do
 
 Please be aware that due to excessive use of templating and compile-time optimizations the build might take well over 10min. If your most recent version of GCC is not the default, you have to give it the path with `-DCMAKE_C_COMPILER=/path/to/gcc -DCMAKE_CXX_COMPILER=/path/to/g++`.
 
+*For unknown reasons mac builds are even slower at the moment and can take more than 30min.*
+
 ### Build options
 
 As of version 0.9.0 Lambda has the following options:
