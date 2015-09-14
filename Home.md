@@ -1,6 +1,7 @@
 ### Welcome to the lambda wiki!
 
   * [[FAQ|Frequently Asked Questions]] -- read these before you do anything else!
+  * [[Executables]] -- having difficulty running the downloaded executable?
   * [[Examples|Example command lines]] -- some examples that explain the options in an obvious way.
   * [[Indexes|Pre-built database indexes]] -- pre-built indexes ready for download!
   * [[Tuning|Tuning]] -- advanced options and optimization instructions.
