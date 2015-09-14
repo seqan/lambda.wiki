@@ -1,6 +1,7 @@
 ### Read first
   * [[Home]]
   * [[FAQ|Frequently Asked Questions]]
+  * [[Executables]]
 
 ### Running lambda
   * [[Examples|Example command lines]]
