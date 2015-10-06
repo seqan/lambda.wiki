@@ -1,3 +1,17 @@
+## Version 0.9.1 [2015/09/]
+
+### new features of `lambda`
+
+  - mmapped IO for the database enabling faster startup and memory sharing between instances ([#3](/seqan/lambda/issues/3))
+
+### new features of `lambda_indexer`
+
+  - radixsort suffix array creation (originally by @meiers) resulting in 30% speed-up and 30% less RAM ([#11](/seqan/lambda/issues/11))
+
+### changes in command line interface of `lambda_indexer`
+
+  - all previous algorithms based on sorting superseded by radixsort, please remove e.g. `-a quicksort` from your scripts
+
 ## Version 0.9.0 [2015/09/14]
 
 ### new features
