@@ -1,4 +1,4 @@
-## Version 0.9.1 [2015/09/]
+## Version 0.9.1 [2015/10/??]
 
 ### new features of `lambda`
 
@@ -6,11 +6,15 @@
 
 ### new features of `lambda_indexer`
 
-  - radixsort suffix array creation (originally by @meiers) resulting in 30% speed-up and 30% less RAM ([#11](/seqan/lambda/issues/11))
+  - radixsort suffix array creation (originally by @meiers) resulting in over 30% less RAM and up to 30% speed-up ([#11](/seqan/lambda/issues/11))
 
 ### changes in command line interface of `lambda_indexer`
 
   - all previous algorithms based on sorting superseded by radixsort, please remove e.g. `-a quicksort` from your scripts
+
+### bug-fixes and minor changes
+
+  - build in release mode by default ([#29](/seqan/lambda/issues/29))
 
 ## Version 0.9.0 [2015/09/14]
 
