@@ -16,7 +16,7 @@
 
   - build in release mode by default ([#29](/seqan/lambda/issues/29))
   - improved progress reporting during indexing ([#31](/seqan/lambda/issues/31))
-  - check if the index file is compatible or too old ([#32](/seqan/lambda/issues/32))
+  - detect most cases where the index is incompatible ([#32](/seqan/lambda/issues/32))
 
 ## Version 0.9.0 [2015/09/14]
 
