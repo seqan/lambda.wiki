@@ -31,13 +31,13 @@ Please be aware that due to excessive use of templating and compile-time optimiz
 
 ### Build options
 
-As of version 0.9.0 Lambda has the following options:
+NAME             | description   | default | since
+-----------------|---------------|---------|------
+LAMBDA_FASTBUILD |Setting this is useful for debugging, because the build will be faster. Only BLASTP and BLASTX and only Blosum62 scoring will be supported. | off | 0.9.0
+LAMBDA_MMAPPED_DB | Use [memory-mapped IO](https://en.wikipedia.org/wiki/Memory-mapped_file) to access the database.| on | 0.9.1
+LAMBDA_NATIVE_BUILD | Deactivating this will disable CPU-specific optimization, but in return your binary will work on different *hardware* than the one you are building from. | on | 0.9.0
+LAMBDA_STATIC_BUILD | Activate to include all libs in the binary. This will result in a bigger binary but in return work on different *software* than the one you are building from (e.g. compiler and OS version). | off | 0.9.0
 
-NAME             | description   | default
------------------|---------------|---------
-LAMBDA_FASTBUILD |Setting this is useful for debugging, because the build will be faster. Only BLASTP and BLASTX and only Blosum62 scoring will be supported. | off
-LAMBDA_NATIVE_BUILD | Deactivating this will disable CPU-specific optimization, but in return your binary will work on different *hardware* than the one you are building from. | on
-LAMBDA_STATIC_BUILD | Activate to include all libs in the binary. This will result in a bigger binary but in return work on different *software* than the one you are building from (e.g. compiler and OS version). | off
 
 To build **portable binaries** of Lambda, deactivate native builds and activate static builds, i.e. pass `-DLAMBDA_NATIVE_BUILD=0 -DLAMBDA_STATIC_BUILD=1` to cmake.
 
