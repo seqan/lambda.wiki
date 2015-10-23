@@ -14,4 +14,4 @@ A generic `x86_64` (also called `amd64`) executable is available for FreeBSD. It
 
 ### Mac OS X / Darwin executables
 
-The Mac binaries are built on OS X 10.11 / Darwin 14.5.0 by `g++-4.9.3` from MacPorts. They are built with target compatibility to 10.9 and have gcc parts compiled in statically. The binaries should be portable, but in case they do not work, I recommend [[build from source|building from source]] (although it is very slow on mac).
+The Mac binaries are built on OS X 10.11 / Darwin 14.5.0 by `g++-4.9.3` from MacPorts. They are built with target compatibility to 10.9 and have gcc parts compiled in statically. The binaries should be portable, but in case they do not work, I recommend [[building from source|building from source]] (although it is very slow on mac).
