@@ -1,4 +1,4 @@
-## Version 0.9.1 [2015/10/??]
+## Version 0.9.1 [2015/10/23]
 
 ### new features of `lambda`
 
