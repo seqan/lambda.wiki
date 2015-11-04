@@ -41,4 +41,4 @@ LAMBDA_STATIC_BUILD | Activate to include all libs in the binary. This will resu
 
 To build **portable binaries** of Lambda, deactivate native builds and activate static builds, i.e. pass `-DLAMBDA_NATIVE_BUILD=0 -DLAMBDA_STATIC_BUILD=1` to cmake.
 
-Please note that it is [not possible](https://developer.apple.com/library/mac/qa/qa1118/_index.html) to build static binaries on Mac OS X so setting the last Flag has no effect there.
+Please note that it is [not possible](https://developer.apple.com/library/mac/qa/qa1118/_index.html) to build completely static binaries on Mac OS X, but the the last flag at least packages the compiler specific bits into the binary.
