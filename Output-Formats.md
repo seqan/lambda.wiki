@@ -44,7 +44,7 @@ Currently three of the native BLAST output formats are supported:
 | `qframe`         | Query frame                                |
 | `sframe`         | Subject frame                              |
 
-For the *tabular* and *tabular with comments lines* formats you may specify the order and column composition. The columns have the same specifiers as in BLAST+, right now all of the above are supported via the command line options `--output-columns`. Please not that it is recommend to keep the first 12 columns as they are for compatibility, i.e. you should always prefix "std": `--output-columns "std score qframe"`.
+For the *tabular* and *tabular with comments lines* formats you may specify the order and column composition. The columns have the same specifiers as in BLAST+, right now all of the above are supported via the command line option `--output-columns`. Please not that it is recommend to keep the first 12 columns as they are for compatibility, i.e. you should always prefix "std": `--output-columns "std score qframe"`.
 
 # SAMTOOLS formats
 
@@ -85,7 +85,7 @@ Following the recommendations of the specification the **SEQ** field is only wri
 | `YF` | subject frame                                 |
 | `ZQ` | query protein sequence (`*` for BLASTN)       |
 
-These tags can be specified with the command line argument `--sam-bam-tags`.
+These tags can be specified with the command line argument `--sam-bam-tags`. If you would like to see any other tags supported, please don't hesitate to contact us.
 
 ### Header
 
