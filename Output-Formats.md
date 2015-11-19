@@ -77,7 +77,6 @@ Following the recommendations of the specification the **SEQ** field is only wri
 | `OC` | query protein cigar (`*` for BLASTN)          |
 | `NM` | edit distance (in protein space unless BLASTN)|
 | `IH` | number of matches this query has              |
-| `ZS` | query start (in DNA if original was DNA)      |
 | `ZE` | expect value                                  |
 | `ZR` | raw score                                     |
 | `ZI` | % identity (in protein space unless BLASTN)   |
