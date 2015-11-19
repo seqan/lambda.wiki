@@ -1,4 +1,11 @@
-## BLAST output formats
+Lambda supports five output formats, specified by their file extensions:
+  * `.m0`, `.m8`, `.m9` (Blast formats)
+  * `.sam`, `.bam` (Samtools' formats)
+
+There is also support for on-the-fly transparent compression of of all formats (other than BAM which already is compressed). Just add `.gz` or `.bz2` to the end of the output filename, e.g. `output.m9.gz` or `output.sam.bz2`. Depending on processor speed in relation to disk-speed it might even be faster to add `.gz` than to not using compression.
+
+
+# BLAST output formats
 
 Currently three of the native BLAST output formats are supported:
 
@@ -9,9 +16,37 @@ Currently three of the native BLAST output formats are supported:
 | tabular with comment lines                   | `-m 9`           | `-outfmt 7` | `.m9` |
 
 
-TODO add documentation for output columns
+### Custom columns
 
-## SAM and BAM
+| specifier        | description                                |
+|------------------|--------------------------------------------|
+| `std`            | Default 12 columns (Query Seq-id, Subject Seq-id, Percentage of identical matches, Alignment length, Number of mismatches, Number of gap openings, Start of alignment in query, End of alignment in query, Start of alignment in subject, End of alignment in subject, Expect value, Bit score) |
+| `qseqid`         | Query Seq-id                               |
+| `qlen`           | Query sequence length                      |
+| `sseqid`         | Subject Seq-id                             |
+| `slen`           | Subject sequence length                    |
+| `qstart`         | Start of alignment in query                |
+| `qend`           | End of alignment in query                  |
+| `sstart`         | Start of alignment in subject              |
+| `send`           | End of alignment in subject                |
+| `evalue`         | Expect value                               |
+| `bitscore`       | Bit score                                  |
+| `score`          | Raw score                                  |
+| `length`         | Alignment length                           |
+| `pident`         | Percentage of identical matches            |
+| `nident´         | Number of identical matches                |
+| `mismatch`       | Number of mismatches                       |
+| `positive`       | Number of positive-scoring matches         |
+| `gapopen`        | Number of gap openings                     |
+| `gaps`           | Total number of gaps                       |
+| `ppos`           | Percentage of positive-scoring matches     |
+| `frames`         | Query and subject frames separated by a '/'|
+| `qframe`         | Query frame                                |
+| `sframe`         | Subject frame                              |
+
+For the *tabular* and *tabular with comments lines* formats you may specify the order and column composition. The columns have the same specifiers as in BLAST+, right now all of the above are supported via the command line options `--output-columns`. Please not that it is recommend to keep the first 12 columns as they are for compatibility, i.e. you should always prefix "std": `--output-columns "std score qframe"`.
+
+# SAM and BAM
 
 Since version 0.9.2 Lambda also supports the SAM and BAM formats (`.sam` and `.bam`). Since SAM and BAM are originally not designed for local alignments, especially of protein sequences, this document describes Lambda's implementation of the standard.
 
@@ -58,8 +93,3 @@ These tags can be specified with the command line argument `--sam-bam-tags`.
 BAM files require all subject names to be written to the header. For SAM this is not required, so Lambda does
 not automatically do it to save space (especially for protein database this is a lot!). If you still want
 them with SAM, e.g. for better BAM compatibility, use the `--sam-with-refheader` option.
-
-
-## Compression
-
-Lambda supports on-the-fly transparent compression of of all formats (other than BAM which already is compressed). Just add `.gz` or `.bz2` to the end of the output filename, e.g. `output.m9.gz` or `output.sam.bz2`. Depending on processor speed in relation to disk-speed it might even be faster to add `.gz` than to not using compression.
