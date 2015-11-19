@@ -6,6 +6,7 @@
 ### Running lambda
   * [[Examples|Example command lines]]
   * [[Indexes|Pre-built database indexes]]
+  * [[Output Formats]]
   * [[Tuning|Tuning]]
 
 ### Source code
