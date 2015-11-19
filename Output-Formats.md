@@ -57,7 +57,7 @@ Please see the [official specification](https://samtools.github.io/hts-specs/SAM
 |**QNAME**| name of the query sequence, truncated at first whitespace       |
 |**FLAG** | bit 16 and bit 256 implemented in a standard conform way        |
 |**RNAME**| name of the subject sequence, truncated at first whitespace     |
-|**POS**  | begin position of alignment on subject sequence; position on original untranslated DNA sequence for TBlastN, TBlastX; position on protein sequence for BlastP, BlastX|
+|**POS**  | begin position of alignment on subject sequence; position on original untranslated DNA sequence for TBlastN, TBlastX, end position if negative strand; position on protein sequence for BlastP, BlastX|
 |**MAPQ** | `255`                                                           |
 |**CIGAR**| query DNA cigar (untranslated DNA sequence for BlastX, TBlastX); `*` for BlastP, TBlastN; reversed if negative strand/frame |
 |**RNEXT**| `*`                                                             |
