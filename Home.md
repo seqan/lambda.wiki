@@ -4,6 +4,7 @@
   * [[Executables]] -- having difficulty running the downloaded executable?
   * [[Examples|Example command lines]] -- some examples that explain the options in an obvious way.
   * [[Indexes|Pre-built database indexes]] -- pre-built indexes ready for download!
+  * [[Output Formats]] -- documentation on BLAST and SAMTOOLS formats used in Lambda.
   * [[Tuning|Tuning]] -- advanced options and optimization instructions.
   * [[Building|Building from source]] -- help on compiling Lambda.
   * [[Changelog]] -- history of new features and resolved bugs.
