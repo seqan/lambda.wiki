@@ -46,7 +46,7 @@ Currently three of the native BLAST output formats are supported:
 
 For the *tabular* and *tabular with comments lines* formats you may specify the order and column composition. The columns have the same specifiers as in BLAST+, right now all of the above are supported via the command line options `--output-columns`. Please not that it is recommend to keep the first 12 columns as they are for compatibility, i.e. you should always prefix "std": `--output-columns "std score qframe"`.
 
-# SAM and BAM
+# SAMTOOLS formats
 
 Since version 0.9.2 Lambda also supports the SAM and BAM formats (`.sam` and `.bam`). Since SAM and BAM are originally not designed for local alignments, especially of protein sequences, this document describes Lambda's implementation of the standard.
 
