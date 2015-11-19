@@ -34,7 +34,7 @@ Currently three of the native BLAST output formats are supported:
 | `score`          | Raw score                                  |
 | `length`         | Alignment length                           |
 | `pident`         | Percentage of identical matches            |
-| `nident´         | Number of identical matches                |
+| `nident`         | Number of identical matches                |
 | `mismatch`       | Number of mismatches                       |
 | `positive`       | Number of positive-scoring matches         |
 | `gapopen`        | Number of gap openings                     |
