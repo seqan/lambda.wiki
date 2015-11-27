@@ -1,3 +1,20 @@
+## Version 0.9.2 [2015/11/27]
+
+### new features of `lambda`
+
+  - support for SAM and BAM output formats ([#15](/seqan/lambda/issues/15)), see also [[Output-Formats]]
+
+### new features of `lambda_indexer`
+
+  - truncate subject IDs by default to save lots of space (can be deactivated) ([#37](/seqan/lambda/issues/37))
+
+### bug-fixes and minor changes
+
+  - using SEG files works again ([#33](/seqan/lambda/issues/33))
+  - compiler specific parts linked statically on Mac OS X ([#34](/seqan/lambda/issues/34))
+  - BLASTN indexes were incorrectly classified as old format ([#35](/seqan/lambda/issues/35))
+
+
 ## Version 0.9.1 [2015/10/23]
 
 ### new features of `lambda`
