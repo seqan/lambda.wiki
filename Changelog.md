@@ -13,6 +13,7 @@
   - using SEG files works again ([#33](/seqan/lambda/issues/33))
   - compiler specific parts linked statically on Mac OS X ([#34](/seqan/lambda/issues/34))
   - BLASTN indexes were incorrectly classified as old format ([#35](/seqan/lambda/issues/35))
+  - if an outdated index was detected the value 200 is returned by lambda, so scripts can automatically recreate indexes if using them fails ([#35](/seqan/lambda/issues/35))
 
 
 ## Version 0.9.1 [2015/10/23]
