@@ -5,7 +5,7 @@ Either download the source from the [releases] (https://github.com/seqan/lambda/
 % git clone https://github.com/seqan/lambda.git
 ```
 
-The latest master branch is not always guaranteed to build, although I do my best to prevent breakage.
+The latest master branch is not always guaranteed to build, although I do my best to prevent breakage. Current status of the master branch: ![Travis CI build status](https://travis-ci.org/seqan/lambda.svg?branch=master)
 
 ### Build requirements
 
