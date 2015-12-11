@@ -1,3 +1,14 @@
+## Version 0.9.3 [2015/12/11]
+
+### infrastructure
+  - added app tests ([#14](/seqan/lambda/issues/14))
+  - added continuous integration via travis ([#39](/seqan/lambda/issues/39))
+
+### bug-fixes and minor changes
+  - using indexes that are read-only now works ([#38](/seqan/lambda/issues/38))
+  - fixed a crash in TBlastN-mode ([#40](/seqan/lambda/issues/40))
+  - fixed a crash in BlastN-mode in combination with suffix array index type ([#41](/seqan/lambda/issues/41))
+
 ## Version 0.9.2 [2015/11/27]
 
 ### new features of `lambda`
