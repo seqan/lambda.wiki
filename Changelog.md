@@ -1,3 +1,10 @@
+## Version 0.9.4 [2016/03/01]
+
+### infrastructure
+  - reduced build times on GCC via parallelization ([#45](/seqan/lambda/issues/45))
+  
+*WIP*
+
 ## Version 0.9.3 [2015/12/11]
 
 ### infrastructure
