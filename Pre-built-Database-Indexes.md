@@ -12,7 +12,7 @@ Uniref50 | 20151211 |[http](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda0
 Uniprot Trembl | 20151211 |[http](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda090/20151211/uniprot_trembl.tar.gz) [ftp](ftp://ftp.imp.fu-berlin.de/pub/lambda/index/lambda090/20151211/uniprot_trembl.tar.gz) | 26 GiB| ~55 GiB
 Uniprot Sprot | 20151211 |[http](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda090/20151211/uniprot_sprot.tar.gz) [ftp](ftp://ftp.imp.fu-berlin.de/pub/lambda/index/lambda090/20151211/uniprot_sprot.tar.gz) | 0.3 GiB | <1 GiB
 
-_You need to unpack the downloaded files with `tar xzf FILENAME` and can then give the `.fasta` file as database argument to LAMBDA. Should unpacking fail, please ensure that the files' checksum are correct with the `md5sum` (Linux) or `md5` (BSD, OS X) tools; the true values for comparison are [here](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda090/20151211/md5sums)._
+_You need to unpack the downloaded files with `tar xzf FILENAME` and can then give the `.fasta` or `.fasta.gz` file as database argument to LAMBDA. Should unpacking fail, please ensure that the files' checksum are correct with the `md5sum` (Linux) or `md5` (BSD, OS X) tools; the true values for comparison are [here](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda090/20151211/md5sums)._
 
 _Note that the RAM required was measured with a query file of 300MiB. If your query file is bigger you need to add its size to the required amount of RAM._
 
