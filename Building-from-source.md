@@ -9,9 +9,9 @@ The latest master branch is not always guaranteed to build, although I do my bes
 
 ### Build requirements
 
-  - **platforms:** 64-bit Linux, 64-bit FreeBSD, 64-bit MacOS X
-  - **compilers:** only GCC >= 4.9.1 is supported right now!
-  - **cmake** >= 2.8.2
+  - **platforms:** Linux, FreeBSD, MacOS X or OpenBSD (only 64bit tested for each)
+  - **compilers:** gcc ≥ 4.9.1 or clang ≥ 3.8.0
+  - **cmake** ≥ 3.0.0
 
 Other platforms are currently not a priority, but I do accept patches if they don't break anything else.
 
@@ -25,7 +25,7 @@ Other platforms are currently not a priority, but I do accept patches if they do
 % make -j2
 ```
 
-Please be aware that due to excessive use of templating and compile-time optimizations the build might take well over 10min. If your most recent version of GCC is not the default, you have to give it the path with `-DCMAKE_C_COMPILER=/path/to/gcc -DCMAKE_CXX_COMPILER=/path/to/g++`.
+Please be aware that due to excessive use of templating and compile-time optimizations the build might take well over 10min. If your most recent version of GCC is not the default, you have to give it the path with `-DCMAKE_CXX_COMPILER=/path/to/g++`.
 
 *For unknown reasons mac builds are even slower at the moment and can take more than 30min.*
 
