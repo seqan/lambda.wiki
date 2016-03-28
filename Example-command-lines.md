@@ -1,7 +1,7 @@
 ## Simple BlastX-like run
 
 1. Download pre-formatted UniprotSprot from [[Pre-built-Database-Indexes]] and unpack.
-1. Select your query file or take [this example](ftp://ftp.imp.fu-berlin.de/pub/lambda/uniprot_sprot.fasta).
+1. Select your query file or take [this example](ftp://ftp.imp.fu-berlin.de/pub/lambda/1k_long_reads.fna).
 1. Run `bin/lambda -q /path/to/1k_long_reads.fna -d /path/to/uniprot_sprot.fasta.gz`
 
 You will see something like this:
@@ -46,10 +46,9 @@ SHAA004TF       sp|Q8Z7E2|OMPW_SALTI    50.43   115     49      2       389     
 
 Follow above instructions, but choose `.sam`-format as output. Also use an e-value cutoff of 1e-4. 
 <details> 
-  <summary>How would the command line look? </summary>
+  <summary>How would the command line look? [click to see]</summary>
    `bin/lambda -q /path/to/1k_long_reads.fna -d /path/to/uniprot_sprot.fasta.gz -o output.sam -e 1e-4` 
 </details>
-[scientific e-value notation is supported!]
 
 The program will now print:
 ```
@@ -87,4 +86,6 @@ SHAA002TR       0       sp|A7MD48|SRRM4_HUMAN   403     255     24H84M9I183M9D57
 SHAA004TF       0       sp|P0A916|OMPW_SHIFL    1       255     388H45M12I93M12I183M70H *       0       0       ATGAATAAAACTACTGTTTCTACACTGATCGCCGCCACCCTGTTAGCCGCTGGTTTCTCTGCTTCTGTTTCTGCCCATCAAGCGGGCGATATCATTGTTCGTGCTGGTGCTGTGGTTGTCGCACCCAATGAATCAAGTGATGATGTTGTAATTCCTGGGGTAGGTAATTTAGGTGAGTTTAAAGTCAGTAACGATACTCAACTTGGCTTAAATTTCGGGTATATGTTGACCGATAACATTGGTATTGAGCTATTAGCAGCGACTCCATTTAGCCATGATGTATCTCTAGCGGGTGTTGGTAAAATTGCGGAGACTAAGCATTTACCACCAACCTTAGTTGCACGG       *       ZE:f:7.69801e-23        AS:i:108        ZI:i:50 ZF:i:2  NM:i:57
 SHAA004TF       256     sp|P0A915|OMPW_ECOLI    1       255     388H45M12I93M12I183M70H *       0       0       *       *       ZE:f:7.69801e-23        AS:i:108        ZI:i:50 ZF:i:2  NM:i:57
 SHAA004TF       256     sp|P17266|OMPW_VIBCH    4       255     409H129M12I132M15D51M70H        *       0       0       ACACTGATCGCCGCCACCCTGTTAGCCGCTGGTTTCTCTGCTTCTGTTTCTGCCCATCAAGCGGGCGATATCATTGTTCGTGCTGGTGCTGTGGTTGTCGCACCCAATGAATCAAGTGATGATGTTGTAATTCCTGGGGTAGGTAATTTAGGTGAGTTTAAAGTCAGTAACGATACTCAACTTGGCTTAAATTTCGGGTATATGTTGACCGATAACATTGGTATTGAGCTATTAGCAGCGACTCCATTTAGCCATGATGTATCTCTAGCGGGTGTTGGTAAAATTGCGGAGACTAAGCATTTACCACCAACCTTAGTTGCACGG    *       ZE:f:2.23978e-22        AS:i:106        ZI:i:52 ZF:i:2  NM:i:54
+[...]
 ```
+For more information on the selection of output formats and more fine-grained options, see the [article Output-Formats].
