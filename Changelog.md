@@ -1,7 +1,9 @@
-## Version 0.9.4 [2016/03/01]
+## Version 0.9.4 [2016/04/08]
 
 ### infrastructure
   - reduced build times on GCC via parallelization ([#45](/seqan/lambda/issues/45))
+  - LLVM/Clang++ >= 3.8.0 is now supported as compiler ([#27](/seqan/lambda/issues/27))
+  - OpenBSD is now supported as platform (although slower than other Unixes) ([#48](/seqan/lambda/issues/48))
   
 *WIP*
 
