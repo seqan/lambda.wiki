@@ -69,6 +69,8 @@ Please see the [official specification](https://samtools.github.io/hts-specs/SAM
 
 Following the recommendations of the specification the **SEQ** field is only written, if it is different from the previous line's **SEQ** field. This can be changed via Lambda's command line parameter ``--sam-bam-seq`` which can be set to ``always`` or ``never`` (the latter saves more space). This behaviour also applies to the `ZQ` tag defined below.
 
+Via the ``--sam-bam-clip`` parameter you can chose between `hard`-clipping and `soft`-clipping. Soft-clipping will result in full sequences in the **SEQ** and `ZQ` (below) fields while hard-clipping will only show the locally matching part. Depending on that the CIGAR strings will also contain `H` or `S` characters.
+
 ### Optional tags
 
 | tag  | description                                   |
