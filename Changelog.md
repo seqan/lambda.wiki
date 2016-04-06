@@ -1,5 +1,11 @@
 ## Version 0.9.4 [2016/04/08]
 
+### new features
+  - support for soft-clipping in SAM/BAM IO via `--sam-bam-clip` ([#43](/seqan/lambda/issues/43))
+
+### bug-fixes and minor changes
+  - missing or redundant hard-clip indicators in SAM/BAM cigar strings ([#51](/seqan/lambda/issues/51))
+
 ### infrastructure
   - reduced build times on GCC via parallelization ([#45](/seqan/lambda/issues/45))
   - LLVM/Clang++ >= 3.8.0 is now supported as compiler ([#27](/seqan/lambda/issues/27))
