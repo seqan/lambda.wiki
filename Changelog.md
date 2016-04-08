@@ -7,9 +7,11 @@
   - missing or redundant hard-clip indicators in SAM/BAM cigar strings ([#51](/seqan/lambda/issues/51))
 
 ### infrastructure
+  - LLVM/Clang compiler >= 3.8.0 now supported ([#27](/seqan/lambda/issues/27))
   - reduced build times on GCC via parallelization ([#45](/seqan/lambda/issues/45))
-  - LLVM/Clang++ >= 3.8.0 is now supported as compiler ([#27](/seqan/lambda/issues/27))
+  - OS X nightly builds ([#46](/seqan/lambda/issues/46))
   - OpenBSD is now supported as platform (although slower than other Unixes) ([#48](/seqan/lambda/issues/48))
+  - Intel Compiler >= 16.0.2 now supported ([#50](/seqan/lambda/issues/50))
 
 ## Version 0.9.3 [2015/12/11]
 
