@@ -10,7 +10,7 @@ The latest master branch is not always guaranteed to build, although I do my bes
 ### Build requirements
 
   - **platforms:** Linux, FreeBSD, MacOS X or OpenBSD (only 64bit tested for each)
-  - **compilers:** `gcc ≥ 4.9.1`, `clang ≥ 3.8.0` or `icc ≥ 16.0.2`
+  - **compilers:** `gcc ≥ 4.9.1`, `clang ≥ 3.8.0` or `icc ≥ 16.0.2` (GCC is recommended)
   - **cmake** ≥ 3.0.0
 
 Other platforms are currently not a priority, but I do accept patches if they don't break anything else.
