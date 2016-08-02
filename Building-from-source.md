@@ -2,10 +2,12 @@
 
 Either download the source from the [releases] (https://github.com/seqan/lambda/releases) page as `lambda-vX.Y.Z.tar.gz` or check out the master branch with git:
 ```
-% git clone https://github.com/seqan/lambda.git
+% git clone --recursive https://github.com/seqan/lambda.git
 ```
 
-The latest master branch is not always guaranteed to build, although I do my best to prevent breakage. Current status of the master branch: ![Travis CI build status](https://travis-ci.org/seqan/lambda.svg?branch=master)
+The master branch *should* always be in a buildable state, unless this indicator is red: ![Travis CI build status](https://travis-ci.org/seqan/lambda.svg?branch=master).
+
+If you want to use a locally installed version of the SeqAn library, remove the `--recursive` from the call.
 
 ### Build requirements
 
