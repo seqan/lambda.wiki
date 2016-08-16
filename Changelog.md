@@ -1,3 +1,21 @@
+## Version 1.9.0 [2016/08/18]
+
+## Version 1.0.0 [2016/08/18]
+
+### bug-fixes and minor changes
+  - wrong handling of empty databases or such with empty sequences ([#54](/seqan/lambda/issues/54))
+
+### infrastructure
+  - removed the git-subtree and retroactively replaced it with git submodule ([#55](/seqan/lambda/issues/55))
+    - much smaller repository to clone, if you still want SeqAn with Lambda, add `--recursive`
+    - the `1.0.*` series now depends on `SeqAn-2.2.0` and not any longer on a development version
+    - previous git clones have been invalidated and must be forced-pulled or newly cloned
+  - significant decrease in binary size (6.3MB vs 30MB) and compile time (1.5m vs 10m) ([#49](/seqan/lambda/issues/49))
+  - improved continuous integration ([#52](/seqan/lambda/issues/42))
+
+### compatibility
+  - both the interface and the generated index files are fully compatible to the `0.9.*` series
+
 ## Version 0.9.4 [2016/04/08]
 
 ### new features
