@@ -1,5 +1,17 @@
 ## Version 1.9.0 [2016/08/18]
 
+### major changes
+  - new variable length seeding and new seeding strategy, much faster ([#17](/seqan/lambda/issues/17))
+  - new FM index with [EPR dictionaries](http://arxiv.org/pdf/1608.02413.pdf) (faster, but bigger) ([#57](/seqan/lambda/issues/57))
+  - early support for SIMD operations in extension phase (only faster for small reads) ([#58](/seqan/lambda/issues/58))
+  - new database/index format, files now moved to sub-directory, better diagnostics ([#7](/seqan/lambda/issues/7))
+
+### compatibility
+  - support for `.seg` files and masking was removed, it yielded poor results and is superseded by variable length seeding  ([#47](/seqan/lambda/issues/47))
+  - the new index format is incompatible to previous releases and it now uses the `-i` parameter ([#7](/seqan/lambda/issues/7))
+  - both, the command line options and the index-format are subject to change during the `1.9.*` cycle!
+  
+
 ## Version 1.0.0 [2016/08/18]
 
 ### bug-fixes and minor changes
