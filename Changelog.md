@@ -1,4 +1,4 @@
-## Version 1.9.0 [2016/08/18]
+## Version 1.9.0 [2016/08/18] *experimental*
 
 ### major changes
   - new variable length seeding and new seeding strategy, much faster ([#17](/seqan/lambda/issues/17))
@@ -12,7 +12,7 @@
   - both, the command line options and the index-format are subject to change during the `1.9.*` cycle!
   
 
-## Version 1.0.0 [2016/08/18]
+## Version 1.0.0 [2016/08/18] *stable*
 
 ### bug-fixes and minor changes
   - wrong handling of empty databases or such with empty sequences ([#54](/seqan/lambda/issues/54))
