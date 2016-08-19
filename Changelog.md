@@ -1,3 +1,8 @@
+## Version 1.9.1 [2016/08/19] *experimental*
+
+### bug-fixes and minor changes
+  - fix SAM and BAM output ([#61](/seqan/lambda/issues/61))
+
 ## Version 1.9.0 [2016/08/18] *experimental*
 
 ### major changes
