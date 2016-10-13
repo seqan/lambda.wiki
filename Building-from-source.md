@@ -31,17 +31,15 @@ Other platforms are currently not a priority, but I do accept patches if they do
 % make -j2
 ```
 
-Please be aware that due to excessive use of templating and compile-time optimizations the build might take well over 10min. If your most recent version of GCC is not the default, you have to give it the path with `-DCMAKE_CXX_COMPILER=/path/to/g++`.
+Please be aware that due to excessive use of templating and compile-time optimizations the build might take ~~well over 10min~~ around 5min. *macOS builds are slower and can take more than 15min.*
 
-Note that if you overwrite the compiler, you might also have to specify new paths to standard libraries, e.g.
+If your most recent version of GCC is not the default, you have to specify the path. In many setups you then also need to adjust the paths to standard libraries, e.g.
 ```bash
 % cmake ../../lambda \
--DCMAKE_CXX_COMPILER=clang++39 \
--DCMAKE_CXX_FLAGS="-L/usr/local/llvm39/lib" \
--DCMAKE_EXE_LINKER_FLAGS="-Wl,-rpath=/usr/local/llvm39/lib/"
+-DCMAKE_CXX_COMPILER="/path/to/gcc_install/bin/g++" \
+-DCMAKE_CXX_FLAGS="-L/path/to/gcc_install/lib64/" \
+-DCMAKE_EXE_LINKER_FLAGS="-Wl,-rpath=/path/to/gcc_install/lib64/"
 ```
-
-*For unknown reasons mac builds are even slower at the moment and can take more than 30min.*
 
 ### Build options
 
