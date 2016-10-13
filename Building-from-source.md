@@ -1,11 +1,16 @@
 ### Getting the source
 
-Either download the source from the [releases] (https://github.com/seqan/lambda/releases) page as `lambda-vX.Y.Z.tar.gz` or check out the master branch with git:
+Either download the source from the [releases] (https://github.com/seqan/lambda/releases) page as `lambda-lambda-vX.Y.Z.tar.gz` and unzip the file:
+```bash
+% tar xzf lambda-lambda-vX.Y.Z.tar.gz
 ```
+
+*Or* check out the master branch with git:
+```bash
 % git clone --recursive https://github.com/seqan/lambda.git
 ```
 
-The master branch *should* always be in a buildable state, unless this indicator is red: ![Travis CI build status](https://travis-ci.org/seqan/lambda.svg?branch=master).
+The master branch *should* always be in a buildable state, unless this indicator is red: ![Travis CI build status](https://travis-ci.org/seqan/lambda.svg?branch=master) [in that case use the latest release!]
 
 If you want to use a locally installed version of the SeqAn library, remove the `--recursive` from the call.
 
@@ -19,15 +24,22 @@ Other platforms are currently not a priority, but I do accept patches if they do
 
 ### Build instructions
 
-```
-% tar xzf lambda-vX.Y.Z.tar.gz
+```bash
 % mkdir -p lambda-build/release
 % cd lambda-build/release
-% cmake ../../lambda-vX.Y.Z
+% cmake ../../lambda              # or in the case of a release ../../lambda-lambda-vX.Y.Z
 % make -j2
 ```
 
 Please be aware that due to excessive use of templating and compile-time optimizations the build might take well over 10min. If your most recent version of GCC is not the default, you have to give it the path with `-DCMAKE_CXX_COMPILER=/path/to/g++`.
+
+Note that if you overwrite the compiler, you might also have to specify new paths to standard libraries, e.g.
+```bash
+% cmake ../../lambda \
+-DCMAKE_CXX_COMPILER=clang++39 \
+-DCMAKE_CXX_FLAGS="-L/usr/local/llvm39/lib" \
+-DCMAKE_EXE_LINKER_FLAGS="-Wl,-rpath=/usr/local/llvm39/lib/"
+```
 
 *For unknown reasons mac builds are even slower at the moment and can take more than 30min.*
 
