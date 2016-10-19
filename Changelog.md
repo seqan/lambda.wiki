@@ -1,3 +1,14 @@
+## Version 1.0.1 [2016/10/??] *stable*
+
+### bug-fixes and minor changes 
+
+  - minor spelling and documentation fixes ([#65](seqan/lambda/pull/65))
+  - make Lambda build on 32bit platforms ([#68](seqan/lambda/issues/68))
+  - make `Release` the default `CMAKE_BUILD_TYPE` again -- If you built Lambda yourself and you didn't set this, please rebuild ([#71](seqan/lambda/pull/71))
+
+### compatibility
+  - both the interface and the generated index files are fully compatible to the `0.9.*` and `1.0.*` series
+
 ## Version 1.9.1 [2016/08/19] *experimental*
 
 ### bug-fixes and minor changes
