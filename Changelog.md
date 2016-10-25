@@ -1,3 +1,13 @@
+## Version 1.9.2 [2016/10/??] *experimental*
+
+### bug-fixes and minor changes 
+
+  - all bug-fixes from 1.0.1
+
+### compatibility
+
+  - the on-disk index format has changed and is **not compatible to `1.9.0` and `1.9.1`**
+
 ## Version 1.0.1 [2016/10/??] *stable*
 
 ### bug-fixes and minor changes 
