@@ -9,7 +9,7 @@ Currently three of the native BLAST output formats are supported:
 
 ### Custom columns
 
-For the *tabular* and *tabular with comments lines* formats you may specify the order and column composition. The columns have the same specifiers as in BLAST+, right now all of the above are supported via the command line option `--output-columns`. Please not that it is recommend to keep the first 12 columns as they are for compatibility, i.e. you should always prefix "std": `--output-columns "std score qframe"`.
+For the *tabular* and *tabular with comments lines* formats you may specify the order and column composition. The columns have the same specifiers as in BLAST+, right now all of the above are supported via the command line option `--output-columns`. Please note that it is recommend to keep the first 12 columns as they are for compatibility, i.e. first write `std` and then custom columns that you want, e.g.`--output-columns "std score qframe"`.
 
 | specifier        | description                                | since   |
 |------------------|--------------------------------------------|---------|
