@@ -1,3 +1,7 @@
+```diff
+- This article refers to the lambda-next branch and releases >= 1.9.2
+```
+
 If you are using LAMBDA in taxonomic workflows, you might want to make use of some of the following features:
 
 ### Printing taxonomic IDs of subject sequences
@@ -17,4 +21,4 @@ When running LAMBDA, you need to tell it to print the taxonomic information:
   * for the tabular [[BLAST Output Formats]], specify, e.g. `--output-columns 'std staxids'`
   * for the [[SAMTOOLS Output Formats]], specify e.g `--sam-bam-tags 'AS NM ZE ZI ZF ZT'` (the last tag is the important one)
 
-Note that this implies no taxonomic binning, you just get the taxa information with your individual matches.
+Note that this implies no taxonomic binning, you just get the taxa corresponding to the subject sequences of  your individual matches.
