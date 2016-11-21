@@ -9,7 +9,7 @@
   * [[Output Formats]]
    * [[BLAST|BLAST Output Formats]]
    * [[SAMTOOLS|SAMTOOLS Output Formats]]
-  * [[Tuning|Tuning]]
+  * [[Taxnomic Workflows]]
 
 ### Source code
   * [[Building|Building from source]]
