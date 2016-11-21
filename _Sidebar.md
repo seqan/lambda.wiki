@@ -9,7 +9,7 @@
   * [[Output Formats]]
    * [[BLAST|BLAST Output Formats]]
    * [[SAMTOOLS|SAMTOOLS Output Formats]]
-  * [[Taxnomic Workflows]]
+  * [[Taxonomic Workflows]]
 
 ### Source code
   * [[Building|Building from source]]
