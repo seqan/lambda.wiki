@@ -9,7 +9,7 @@ If you are using LAMBDA in taxonomic workflows, you might want to make use of so
 First you need to include taxonomic information in your index:
 
   1. Make sure your subject sequences contain **accession numbers**; GIs are not supported. The following accession numbers are automatically detected and extracted from fasta/fastq headers:
-    * UNIPROT ([more information](http://www.uniprot.org/help/accession_numbers))
+    * UniProt ([more information](http://www.uniprot.org/help/accession_numbers))
     * NCBI nucl, NCBI prot, NCBI wgs and NCBI mga ([more information](https://www.ncbi.nlm.nih.gov/Sequin/acc.html))
     * ~~Refseq~~ (not yet supported)
   1. Download a mapping file from the [NCBI](ftp://ftp.ncbi.nlm.nih.gov/pub/taxonomy/accession2taxid/) (make sure it's the correct one).
