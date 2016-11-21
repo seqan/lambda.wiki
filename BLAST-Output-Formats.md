@@ -36,6 +36,4 @@ For the *tabular* and *tabular with comments lines* formats you may specify the 
 | `frames`         | Query and subject frames separated by a '/'|         |
 | `qframe`         | Query frame                                |         |
 | `sframe`         | Subject frame                              |         |
-| `staxids`        | Subject taxonomy ID(s) seperated by `;` ¹  | `1.9.2` |
-
-¹ Note that the subject taxonomy IDs are only available if a taxonomy mapping was supplied during indexing and the sequence was found in the mapping. Otherwise `n/a` will be printed.
+| `staxids`        | Subject taxonomy ID(s) seperated by `;` ([[more information|Taxonomic Workflows]]) | `1.9.2` |
