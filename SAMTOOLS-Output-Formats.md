@@ -29,20 +29,20 @@ Please be aware that if the query sequence is translated, those DNA positions th
 
 ## Optional tags
 
-| tag  | description                                   | since   |
-|------|-----------------------------------------------|---------|
-| `AS` | bit score                                     |         |
-| `OC` | query protein cigar (`*` for BLASTN)          |         |
-| `NM` | edit distance (in protein space unless BLASTN)|         |
-| `IH` | number of matches this query has              |         |
-| `ZE` | expect value                                  |         |
-| `ZR` | raw score                                     |         |
-| `ZI` | % identity (in protein space unless BLASTN)   |         |
-| `ZP` | % positive (in protein space unless BLASTN)   |         |
-| `ZF` | query frame                                   |         |
-| `YF` | subject frame                                 |         |
-| `YT` | Subject taxonomy ID(s) separated by `;`       | `1.9.2` |
-| `ZQ` | query protein sequence (`*` for BLASTN)       |         |
+| tag  | description                                                                 | since   |
+|------|-----------------------------------------------------------------------------|---------|
+| `AS` | bit score                                                                   |         |
+| `OC` | query protein cigar (`*` for BLASTN)                                        |         |
+| `NM` | edit distance (in protein space unless BLASTN)                              |         |
+| `IH` | number of matches this query has                                            |         |
+| `ZE` | expect value                                                                |         |
+| `ZR` | raw score                                                                   |         |
+| `ZI` | % identity (in protein space unless BLASTN)                                 |         |
+| `ZP` | % positive (in protein space unless BLASTN)                                 |         |
+| `ZF` | query frame                                                                 |         |
+| `YF` | subject frame                                                               |         |
+| `YT` | Subject taxonomy ID(s) separated by `;` ([[more info|Taxonomic Workflows]]) | `1.9.2` |
+| `ZQ` | query protein sequence (`*` for BLASTN)                                     |         |
 
 These tags can be specified with the command line argument `--sam-bam-tags`. If you would like to see any other tags supported, please don't hesitate to contact us.
 
