@@ -19,6 +19,6 @@ First you need to include taxonomic information in your index:
 
 When running LAMBDA, you need to tell it to print the taxonomic information:
   * for the tabular [[BLAST Output Formats]], specify e.g. `--output-columns 'std staxids'`
-  * for the [[SAMTOOLS Output Formats]], specify e.g. `--sam-bam-tags 'AS NM ZE ZI ZF ZT'` (the last tag is the important one)
+  * for the [[SAMTOOLS Output Formats]], specify e.g. `--sam-bam-tags 'AS NM ZE ZI ZF YT'` (the last tag is the important one)
 
 Note that this implies no taxonomic binning, you just get the taxa corresponding to the subject sequences of  your individual matches.
