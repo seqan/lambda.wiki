@@ -8,6 +8,7 @@
 ### bug-fixes and minor changes 
 
   - all bug-fixes from 1.0.1
+  - crash when encountering input sequences that are shorter than a seed ([#66](seqan/lambda/issues/66))
 
 ### compatibility
 
