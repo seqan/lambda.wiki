@@ -1,1 +1,0 @@
-This guide covers the most important differences between LAMBDA (all versions `< 1.9.0`) and lambda2 (all versions `>= 1.9.0`).
