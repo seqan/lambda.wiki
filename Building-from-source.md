@@ -43,14 +43,14 @@ If your most recent version of GCC is not the default, you have to specify the p
 
 ### Build options
 
-NAME             | description   | default | since
------------------|---------------|---------|------
-LAMBDA_FASTBUILD |Setting this is useful for debugging, because the build will be faster. Only BLASTP and BLASTX support will be built. | off | 0.9.0
-LAMBDA_NATIVE_BUILD | Deactivating this will disable CPU-specific optimization, but in return your binary will work on different *hardware* than the one you are building from. | on | 0.9.0
-LAMBDA_STATIC_BUILD | Activate to include all libs in the binary. This will result in a bigger binary but in return work on different *software* than the one you are building from (e.g. compiler and OS version). | off | 0.9.0
-LAMBDA_MMAPPED_DB | Use [memory-mapped IO](https://en.wikipedia.org/wiki/Memory-mapped_file) to access the database.| on | 0.9.1
-LAMBDA_LINGAPS_OPT | This activates optimized codepaths for linear gaps costs (i.e. additional gap open cost == 0). It has no drawbacks other than increased compile time and binary size. | off | 1.0.0
-
+NAME                          | description   | default | since
+------------------------------|---------------|---------|------
+LAMBDA_FASTBUILD              | Setting this is useful for debugging, because the build will be faster. Only BLASTP and BLASTX support will be built. | off | 0.9.0
+LAMBDA_MMAPPED_DB             | Use [memory-mapped IO](https://en.wikipedia.org/wiki/Memory-mapped_file) to access the database.| on | 0.9.1
+LAMBDA_LINGAPS_OPT            | This activates optimized codepaths for linear gaps costs (i.e. additional gap open cost == 0). It has no drawbacks other than increased compile time and binary size. | off | 1.0.0
+LAMBDA_LONG_PROTEIN_SUBJ_SEQS | Make max protein sequence length == 4.3billion instead of 65,535. **If you set this all previously built indexes will be incompatible!** | off | 1.9.2
+LAMBDA_NATIVE_BUILD           | Deactivating this will disable CPU-specific optimization, but in return your binary will work on different *hardware* than the one you are building from. | on | 0.9.0
+LAMBDA_STATIC_BUILD           | Activate to include all libs in the binary. This will result in a bigger binary but in return work on different *software* than the one you are building from (e.g. compiler and OS version). | off | 0.9.0
 
 To build **portable binaries** of Lambda, deactivate native builds and activate static builds, i.e. pass `-DLAMBDA_NATIVE_BUILD=0 -DLAMBDA_STATIC_BUILD=1` to cmake.
 
