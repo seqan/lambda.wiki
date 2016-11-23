@@ -2,6 +2,7 @@
   * [[Home]]
   * [[FAQ|Frequently Asked Questions]]
   * [[Executables]]
+  * [[LAMBDA → Lambda2|LAMBDA → Lambda2 guide]]
 
 ### Running lambda
   * [[Examples|Example command lines]]
