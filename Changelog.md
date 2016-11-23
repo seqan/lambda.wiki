@@ -1,5 +1,10 @@
 ## Version 1.9.2 [2016/10/??] *experimental*
 
+### features
+
+  - species annotation of subject sequences, see [[Taxonomic Workflows]] ([#63](seqan/lambda/issues/63))
+  - Compile time option that enables larger protein databases sequences ([#70](seqan/lambda/issues/70))
+
 ### bug-fixes and minor changes 
 
   - all bug-fixes from 1.0.1
@@ -11,10 +16,13 @@
 ## Version 1.0.1 [2016/10/??] *stable*
 
 ### bug-fixes and minor changes 
-
   - minor spelling and documentation fixes ([#65](seqan/lambda/pull/65))
   - make Lambda build on 32bit platforms ([#68](seqan/lambda/issues/68))
   - make `Release` the default `CMAKE_BUILD_TYPE` again -- If you built Lambda yourself and you didn't set this, please rebuild ([#71](seqan/lambda/pull/71))
+
+### infrastructure
+  - Lambda is now available in Debian as [`lambda-align`](https://packages.debian.org/search?searchon=names&keywords=lambda-align)
+  - it is also built on many non-x86 platforms, including PowerPC and Sparc64
 
 ### compatibility
   - both the interface and the generated index files are fully compatible to the `0.9.*` and `1.0.*` series
