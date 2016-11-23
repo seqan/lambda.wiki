@@ -6,7 +6,7 @@ If you are using LAMBDA in taxonomic workflows, you might want to make use of so
 
 ### Printing taxonomic IDs of subject sequences
 
-First you need to include taxonomic information in your index:
+**During the indexing step** (you only need to do this once!):
 
   1. Make sure your subject sequences contain **accession numbers**; GIs are not supported. The following accession numbers are automatically detected and extracted from fasta/fastq headers:
     * UniProt ([more information](http://www.uniprot.org/help/accession_numbers))
@@ -17,7 +17,7 @@ First you need to include taxonomic information in your index:
     * Building the new index will take longer, but it only increases the index's size by a few MBs.
     * If LAMBDA fails to assign most of your sequences to taxa, it will warn you!
 
-When running LAMBDA, you need to tell it to print the taxonomic information:
+**When running LAMBDA,** you need to tell it to print the taxonomic information:
   * for the tabular [[BLAST Output Formats]], specify e.g. `--output-columns 'std staxids'`
   * for the [[SAMTOOLS Output Formats]], specify e.g. `--sam-bam-tags 'AS NM ZE ZI ZF YT'` (the last tag is the important one)
 
