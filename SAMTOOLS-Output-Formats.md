@@ -29,20 +29,27 @@ Please be aware that if the query sequence is translated, those DNA positions th
 
 ## Optional tags
 
-| tag  | description                                                                 | since   |
-|------|-----------------------------------------------------------------------------|---------|
-| `AS` | bit score                                                                   |         |
-| `OC` | query protein cigar (`*` for BLASTN)                                        |         |
-| `NM` | edit distance (in protein space unless BLASTN)                              |         |
-| `IH` | number of matches this query has                                            |         |
-| `ZE` | expect value                                                                |         |
-| `ZR` | raw score                                                                   |         |
-| `ZI` | % identity (in protein space unless BLASTN)                                 |         |
-| `ZP` | % positive (in protein space unless BLASTN)                                 |         |
-| `ZF` | query frame                                                                 |         |
-| `YF` | subject frame                                                               |         |
-| `st` | Subject taxonomy ID(s) separated by `;` ([[more info|Taxonomic Workflows]]) | `1.9.2` |
-| `ZQ` | query protein sequence (`*` for BLASTN)                                     |         |
+| tag <br/> (lambda) | tag <br/> (lambda2)  | description                                   |
+|:----:|:----:|-----------------------------------------------------------------------------|
+|      |      | ***official***                                                              |
+| `AS` | `AS` | bit score                                                                   |
+| `OC` | `OC` | query protein cigar (`*` for BLASTN)                                        |
+| `NM` | `NM` | edit distance (in protein space unless BLASTN)                              |
+| `IH` | `IH` | number of matches this query has                                            |
+|      |      | ***regarding the alignment***                                               |
+| `ZE` | `ae` | expect value                                                                |
+| `ZR` | `ar` | raw score                                                                   |
+| `ZI` | `ai` | % identity (in protein space unless BLASTN)                                 |
+| `ZP` | `ap` | % positive (in protein space unless BLASTN)                                 |
+|      |      | ***regarding the query sequence***                                          |
+| `ZF` | `qf` | query frame                                                                 |
+| `ZQ` | `qs` | query protein sequence (`*` for BLASTN)                                     |
+|      |      | ***regarding the subject sequence***                                        |
+| `YF` | `sf` | subject frame                                                               |
+| n/a  | `st` | subject taxonomy ID(s) separated by `;` ([[more info|Taxonomic Workflows]]) |
+|      |      | ***regarding all matches of this query***                                   |
+| n/a  | `ls` | lowest common ancestor id ([[more info|Taxonomic Workflows]])               |
+| n/a  | `lt` | lowest common ancestor taxonomy id ([[more info|Taxonomic Workflows]])      |
 
 These tags can be specified with the command line argument `--sam-bam-tags`. If you would like to see any other tags supported, please don't hesitate to contact us.
 
