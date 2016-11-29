@@ -15,3 +15,7 @@ TODO double indexing
 ## Taxonomic workflows
 
 Lambda now supports multiple options that assist you when working with (or searching for) taxonomies. Please see the [[extra article|Taxonomic Workflows]].
+
+## Output-Formats
+
+New optional tags where added to SAM/BAM, but also some old tags were renamed, see [[SAMTOOLS Output Formats]].
