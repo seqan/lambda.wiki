@@ -41,7 +41,7 @@ Please be aware that if the query sequence is translated, those DNA positions th
 | `ZP` | % positive (in protein space unless BLASTN)                                 |         |
 | `ZF` | query frame                                                                 |         |
 | `YF` | subject frame                                                               |         |
-| `YT` | Subject taxonomy ID(s) separated by `;` ([[more info|Taxonomic Workflows]]) | `1.9.2` |
+| `st` | Subject taxonomy ID(s) separated by `;` ([[more info|Taxonomic Workflows]]) | `1.9.2` |
 | `ZQ` | query protein sequence (`*` for BLASTN)                                     |         |
 
 These tags can be specified with the command line argument `--sam-bam-tags`. If you would like to see any other tags supported, please don't hesitate to contact us.
