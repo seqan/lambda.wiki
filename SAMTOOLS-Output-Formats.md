@@ -48,7 +48,7 @@ Please be aware that if the query sequence is translated, those DNA positions th
 | `YF` | `sf` | subject frame                                                               |
 | n/a  | `st` | subject taxonomy ID(s) separated by `;` ([[more info|Taxonomic Workflows]]) |
 |      |      | ***regarding all matches of this query***                                   |
-| n/a  | `ls` | lowest common ancestor name ([[more info|Taxonomic Workflows]])             |
+| n/a  | `ls` | lowest common ancestor scientific name ([[more info|Taxonomic Workflows]])  |
 | n/a  | `lt` | lowest common ancestor taxonomy id ([[more info|Taxonomic Workflows]])      |
 
 These tags can be specified with the command line argument `--sam-bam-tags`. If you would like to see any other tags supported, please don't hesitate to contact us.
