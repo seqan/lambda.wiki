@@ -23,11 +23,33 @@ You only need to do this once:
 ### When running LAMBDA
 
 You need to tell it to print the taxonomic information:
-  * for the tabular [[BLAST Output Formats]], specify e.g. `--output-columns 'std staxids'`
-  * for the [[SAMTOOLS Output Formats]], specify e.g. `--sam-bam-tags 'AS NM ZE ZI ZF st'` (the last tag is the important one)
+  * for the tabular [[BLAST Output Formats]], specify e.g. `--output-columns 'std staxids'`.
+  * for the [[SAMTOOLS Output Formats]], specify e.g. `--sam-bam-tags 'AS NM ZE ZI ZF st'` (the last tag is the important one).
+  * there is no impact on the run-time of lambda.
 
-Note that this implies no taxonomic binning, you just get the taxa corresponding to the subject sequences of  your individual matches.
+Note that this implies no taxonomic binning, you just get the taxa corresponding to the subject sequences of  your individual matches, i.e. **staxids is a per-match specifier**.
 
 ## LCA computation / taxonomic binning
 
-TODO
+Lambda can do taxonomic binning, i.e. it will compute the lowest common ancestor taxon for all matches of one query sequence. This helps with taxonomic assessment, although it should be noted, that it does no statistical evaluation or weighting of matches. Other tools like [SLIMM](https://github.com/seqan/slimm) do a more complex analysis.
+
+### During the indexing step
+
+You only need to do this once:
+
+  1. Do all of the things for printing subject taxonomic IDs as described above.
+  1. But before that also download the [`taxdump.tar.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump.tar.gz) and untar it to some place.
+  1. Rebuild your index, but in addition to `--acc-tax-map /path/to/file.accession2taxid[.gz]`, also add the path to the untarred taxdump directory, i.e. `--tax-dump-dir /path/to/directory`
+    * this will only marginally increase your indexing build time and index size
+
+### When running LAMBDA
+
+You need to tell it to print the lca information (either as taxon id or scientific name):
+  * for the tabular [[BLAST Output Formats]], specify e.g. `--output-columns 'std lcaid lcataxid'`.
+  * for the [[SAMTOOLS Output Formats]], specify e.g. `--sam-bam-tags 'AS NM ZE ZI ZF ls lt'` (the last two tags are the important one).
+  * there is no significant impact on the run-time of lambda.
+  * although this information field is *printed per-match* (like all other fields), it of course refers to **all matches of the query sequence** -- and is thus identical for all matches of the each query sequence.
+
+Some things to note:
+  * matches against subject sequences that have no identified taxon id do not contribute to LCA computation. Alternatively we could assign all unknown sequences to the root taxon, but this would skew results strongly.
+  * the ``--num-matches`` parameter strongly influences the LCA. Choose smaller values if you always end up with very generic LCAs.
