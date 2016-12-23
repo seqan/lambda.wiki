@@ -11,6 +11,7 @@
    * [[BLAST|BLAST Output Formats]]
    * [[SAMTOOLS|SAMTOOLS Output Formats]]
   * [[Taxonomic Workflows]]
+  * [[Privacy]]
 
 ### Source code
   * [[Building|Building from source]]
