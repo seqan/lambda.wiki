@@ -1,20 +1,28 @@
 ## Version 1.9.2 [2016/10/??] *experimental*
 
-### features
+  - everything from 1.0.1
 
+### features
+  - SIMD parallelization for short query sequences, e.g. Illumina ([#58](seqan/lambda/issues/58))
   - species annotation of subject sequences, see [[Taxonomic Workflows]] ([#63](seqan/lambda/issues/63))
-  - Compile time option that enables larger protein databases sequences ([#70](seqan/lambda/issues/70))
+  - compile time option that enables larger protein databases sequences ([#70](seqan/lambda/issues/70))
+  - taxonomic binning, see [[Taxonomic Workflows]] ([#77](seqan/lambda/issues/77))
+
 
 ### bug-fixes and minor changes 
-
-  - all bug-fixes from 1.0.1
   - crash when encountering input sequences that are shorter than a seed ([#66](seqan/lambda/issues/66))
 
 ### compatibility
 
-  - the on-disk index format has changed and is **not compatible to `1.9.0` and `1.9.1`**
+  - the on-disk index format has changed and is **not compatible to any previous version**
+  - some of the optional `--sam-bam-tags` were renamed, see the [[wiki|SAMTOOLS-Output-Formats#optional-tags]] ([#79](seqan/lambda/issues/79))
+  - requires `seqan-2.3.1`
 
 ## Version 1.0.1 [2016/10/??] *stable*
+
+### features
+  - informs users when new versions are available, see also [[Privacy]] (via `seqan-2.3`)
+  - can use `.sam` and `.bam` also as sequence input (via `seqan-2.3`)
 
 ### bug-fixes and minor changes 
   - minor spelling and documentation fixes ([#65](seqan/lambda/pull/65))
@@ -27,6 +35,7 @@
 
 ### compatibility
   - both the interface and the generated index files are fully compatible to the `0.9.*` and `1.0.*` series
+  - requires `seqan-2.2.0`
 
 ## Version 1.9.1 [2016/08/19] *experimental*
 
