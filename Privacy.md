@@ -1,0 +1,14 @@
+Since `seqan-2.3.0` applications using the argument parser check SeqAn servers for application updates, this includes stable lambda versions since `1.0.1` and experimental versions since `1.9.2`. The functionality helps getting new versions out to users faster. It is also used to inform application developers of new versions of the SeqAn library which means that applications ship with less bugs.
+
+The process of checking for a new version happens at most once a day, during this process the following information is transmitted to the servers:
+  * The lambda version used and the SeqAn version that lambda was built with.
+  * Operating system and CPU type (32 or 64bit)
+
+The server counts the total number of version requests and may also resolve them to geographical regions, however **IP-Addresses are not stored permanently and there is no form of user identification and no tracking whatsoever**.
+
+```diff
++ Lambda collects absolutely no personal information and nothing related to your use +
++ of lambda like selected options and of course also nothing regarding your files!   +
+```
+
+If you still feel uncomfortable with the version check, you may disable it at run-time simply by setting `--version-check OFF`. You can also rebuild lambda and specify `-DSEQAN_VERSION_CHECK_OPT_IN=YES` to change the default value of `--version-check` to `OFF`. You may even specify`-DSEQAN_DISABLE_VERSION_CHECK=YES` to completely remove all codepaths related to this feature.
