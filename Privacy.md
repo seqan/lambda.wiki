@@ -4,9 +4,7 @@ The process of checking for a new version happens at most once a day, during thi
   * The lambda version used and the SeqAn version that lambda was built with.
   * Operating system and CPU type (32 or 64bit)
 
-The server counts the total number of version requests and may also resolve them to geographical regions, however **IP-Addresses are not stored permanently and there is no form of user identification and no tracking whatsoever**.
-
-**Lambda collects absolutely no personal information and nothing related to your use of lambda like selected options and of course also nothing regarding your files!**
+The server counts the total number of version requests and may also resolve them to geographical regions, however **IP-Addresses are not stored permanently and there is no form of user identification and no tracking whatsoever. Lambda collects nothing related to your use of lambda like selected options and of course also nothing regarding your files!**
 
 If you still feel uncomfortable with the version check, you may 
   * disable it at run-time simply by setting `--version-check OFF`; or
