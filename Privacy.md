@@ -8,5 +8,5 @@ The server counts the total number of version requests and may also resolve them
 
 If you still feel uncomfortable with the version check, you may 
   * disable it at run-time simply by setting `--version-check OFF`; or
-  * rebuild lambda and specify `-DSEQAN_VERSION_CHECK_OPT_IN=YES` to change the default value of `--version-check` to `OFF`; or even
-  * rebuild lambda and specify`-DSEQAN_DISABLE_VERSION_CHECK=YES` to completely remove all codepaths related to this feature.
+  * rebuild lambda and specify `-DCMAKE_CXX_ARGS="-DSEQAN_VERSION_CHECK_OPT_IN=YES"` to change the default value of `--version-check` to `OFF`; or even
+  * rebuild lambda and specify`-DCMAKE_CXX_ARGS="-DSEQAN_DISABLE_VERSION_CHECK=YES"` to completely remove all codepaths related to this feature.
