@@ -2,7 +2,7 @@ Since `seqan-2.3.0` applications using the argument parser check SeqAn servers f
 
 The process of checking for a new version happens at most once a day, during this process the following information is transmitted to the servers:
   * The lambda version used and the SeqAn version that lambda was built with.
-  * Operating system and CPU type (32 or 64bit)
+  * Operating system type (Linux, macOS or BSD) and CPU type (32 or 64bit)
 
 The server counts the total number of version requests and may also resolve them to geographical regions, however **IP-Addresses are not stored permanently and there is no form of user identification and no tracking whatsoever. Lambda collects nothing related to your use of lambda like selected options and of course also nothing regarding your files!**
 
