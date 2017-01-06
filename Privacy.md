@@ -1,4 +1,7 @@
-Since `seqan-2.3.0` applications using the argument parser check SeqAn servers for application updates, this includes stable lambda versions since `1.0.1` and experimental versions since `1.9.2`. The functionality helps getting new versions out to users faster. It is also used to inform application developers of new versions of the SeqAn library which means that applications ship with less bugs.
+```diff
+-THIS FEATURE IS NOT YET ACTIVE
+```
+Since `seqan-2.3.0` applications using the argument parser check SeqAn servers for application updates, ~~this includes stable lambda versions since `1.0.1` and experimental versions since `1.9.2`.~~ The functionality helps getting new versions out to users faster. It is also used to inform application developers of new versions of the SeqAn library which means that applications ship with less bugs.
 
 The process of checking for a new version happens at most once a day, during this process the following information is transmitted to the servers:
   * The lambda version used and the SeqAn version that lambda was built with.
