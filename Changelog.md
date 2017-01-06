@@ -3,9 +3,10 @@
   - everything from 1.0.1
 
 ### features
-  - SIMD parallelization for short query sequences, e.g. Illumina ([#58](seqan/lambda/issues/58))
+  - SIMD parallelization for short query sequences, e.g. Illumina; *not yet default* ([#58](seqan/lambda/issues/58))
   - species annotation of subject sequences, see [[Taxonomic Workflows]] ([#63](seqan/lambda/issues/63))
   - compile time option that enables larger protein databases sequences ([#70](seqan/lambda/issues/70))
+  - bi-directional indexes supported; *not yet default* ([#74](seqan/lambda/issues/74))
   - taxonomic binning, see [[Taxonomic Workflows]] ([#77](seqan/lambda/issues/77))
 
 
@@ -21,7 +22,6 @@
 ## Version 1.0.1 [2016/10/??] *stable*
 
 ### features
-  - informs users when new versions are available, see also [[Privacy]] (via `seqan-2.3`)
   - can use `.sam` and `.bam` also as sequence input (via `seqan-2.3`)
 
 ### bug-fixes and minor changes 
