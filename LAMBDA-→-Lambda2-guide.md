@@ -13,8 +13,6 @@ This guide covers the most important differences between LAMBDA (all versions `<
   3. Support for **Masking has been removed**. It didn't improve the results; for BlastN there is variable length seeding to handle repetitive regions.
 
 
-TODO double indexing
-
 ## Taxonomic workflows
 
 Lambda now supports multiple options that assist you when working with (or searching for) taxonomies. Please see the [[extra article|Taxonomic Workflows]].
