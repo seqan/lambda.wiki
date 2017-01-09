@@ -1,4 +1,4 @@
-## Version 1.9.2 [2016/10/??] *experimental*
+## Version 1.9.2 [2017/01/09]  *experimental*
 
   - everything from 1.0.1
 
@@ -19,7 +19,7 @@
   - some of the optional `--sam-bam-tags` were renamed, see the [[wiki|SAMTOOLS-Output-Formats#optional-tags]] ([#79](seqan/lambda/issues/79))
   - requires `seqan-2.3.1`
 
-## Version 1.0.1 [2016/10/??] *stable*
+## Version 1.0.1 [2017/01/09] *stable*
 
 ### features
   - can use `.sam` and `.bam` also as sequence input (via `seqan-2.3`)
