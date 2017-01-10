@@ -1,4 +1,4 @@
-## Version 1.9.2 [2017/01/09]  *experimental*
+## Version 1.9.2 [2017/01/10]  *experimental*
 
   - everything from 1.0.1
 
