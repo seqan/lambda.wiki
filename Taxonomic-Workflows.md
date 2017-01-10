@@ -1,6 +1,6 @@
 ```diff
 - This article refers to the lambda-next branch and releases >= 1.9.2
-- These features are currently EXPERIMENTAL, please give us feedback on them!.
+- These features are currently EXPERIMENTAL, please give us feedback on them!
 ```
 
 If you are using LAMBDA in taxonomic workflows, you might want to make use of some of the following features: 
