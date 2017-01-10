@@ -6,11 +6,11 @@ This guide covers the most important differences between LAMBDA (all versions `<
 
 ## Databases and Indexes
 
-  1. Lambda now stores it's index files in a separate folder instead of cluttering the directory where your original `.fasta` file was. These folders have a `.lambda` extensions, but are regular folders that just contain the different data files needed. This means it is also easy to create different index folders from the same original `.fasta` file.
+  1. Lambda now stores it's index files in a separate folder instead of cluttering the directory where your original `.fasta` file was. These folders have a `.lambda` extension, but are regular folders that just contain the different data files needed. This means it is also easy to create different index folders from the same original `.fasta` file.
 
   2. The option has been renamed from `-d` to `-i`! This is because `-d` is still the option for the **input** of the lambda_indexer.
 
-  3. Support for **Masking has been removed**. It didn't improve the results; for BlastN there is variable length seeding to handle repetitive regions.
+  3. Support for **Masking has been removed**. It didn't improve the results; there is variable length seeding to handle repetitive regions.
 
 
 ## Taxonomic workflows
