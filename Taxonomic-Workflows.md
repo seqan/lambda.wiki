@@ -46,7 +46,7 @@ You only need to do this once:
 
 You need to tell it to print the lca information (either as taxon id or scientific name):
   * for the tabular [[BLAST Output Formats]], specify e.g. `--output-columns 'std lcaid lcataxid'`.
-  * for the [[SAMTOOLS Output Formats]], specify e.g. `--sam-bam-tags 'AS NM ZE ZI ZF ls lt'` (the last two tags are the important one).
+  * for the [[SAMTOOLS Output Formats]], specify e.g. `--sam-bam-tags 'AS NM ae ai qf ls lt'` (the last two tags are the important one).
   * there is no significant impact on the run-time of lambda.
   * although this information field is *printed per-match* (like all other fields), it of course refers to **all matches of the query sequence** -- and is thus identical for all matches of the each query sequence.
 
