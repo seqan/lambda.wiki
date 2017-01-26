@@ -1,17 +1,49 @@
 If for some reason none of the following binaries work, you can [build Lambda from source](building from source). This will also result in executables optimized for your specific platform.
 
-### Linux executables
+# Downstream packages
 
-Two flavors of executables  are built for Linux:
-  1. generic `x86_64` binary
-  2. *AVX*-binary optimized for Intel Sandybridge CPUs and newer
+On the following operating systems there are distribution packages of Lambda that you can install as the root user or ask your administrator to install:
 
-Try the second one first, and if that doesn't work use the generic one. Both binaries are built as static binaries with `g++-5.2.0` on Debian stable and should have no external requirements. 32Bit systems are currently not supported. 
+Distribution | package name | command to install
+-------------|--------------|-------------------
+Ubuntu, Debian, MINT, Devuan... | lambda-align | `apt install lambda-align`
 
-### FreeBSD executables
+*Please check if the downstream version is up to date and use an upstream package instead if it is newer!*
 
-A generic `x86_64` (also called `amd64`) executable is available for FreeBSD. It is built by `g++-5.2.0` on FreeBSD 10.2. It is statically linked and should also run on older FreeBSDs and require no further packages.
+# Upstream packages
 
-### Mac OS X / Darwin executables
+We provide provide our official ("upstream") packages at the GitHub releases page:
 
-The Mac binaries are built on OS X 10.11 / Darwin 14.5.0 by `g++-4.9.3` from MacPorts. They are built with target compatibility to 10.9 and have gcc parts compiled in statically. The binaries should be portable, but in case they do not work, I recommend [[building from source|building from source]] (although it is very slow on mac).
+**https://github.com/seqan/lambda/releases**
+
+If you don't know how to chose the right download, continue reading!
+
+The file names have the following structure:
+```
+lambda-$VERSION-$OS-$ARCH.$EXT
+```
+
+variable   | explanation
+-----------|-----------
+`$VERSION` | usually just take the newest one! Some releases are marked as pre-releases, though, so if you want to be on the safe side, take the "Latest release"
+`$OS` | one of `Linux`, `FreeBSD` and `Mac`. Pick you operating system :)
+`$ARCH` | one of `x86_64_avx2`, `x86_64_sse4` and `x86_64`. If you have a very new processor, try the `_avx2` package, otherwise use the `_sse4` package. In case that also doesn't work, take the general 64bit package (`x86_64`).
+`$EXT` | TODO
+
+
+## GNU/Linux
+
+### Distribution package
+
+
+Distribution | extension
+-------------|----------
+Ubuntu, Debian, MINT, Devuan... | `.deb`
+RedHat, CentOS, Fedora... | `.rpm`
+works everywhere | `.tar.xz`
+
+
+If you have administrator privileges, you can install the system specific packages, otherwise just unzip the generic tarball with `tar xf lambda-x.y.z-Linux-*.tar.xz`.
+
+The generic Linux packages are compiled on a special system to support the largest subset of all available (and still supported versions) out there.   
+
