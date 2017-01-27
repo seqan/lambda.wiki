@@ -6,7 +6,7 @@ On the following operating systems there are distribution packages of Lambda tha
 
 Distribution | package name | command to install
 -------------|--------------|-------------------
-Ubuntu, Debian, MINT, Devuan... | lambda-align | `apt install lambda-align`
+Ubuntu, Debian, MINT, Devuan... | lambda-align | `sudo apt install lambda-align`
 
 *Please check if the downstream version is up to date and use an upstream package instead if it is newer!*
 
@@ -28,7 +28,7 @@ variable   | explanation
 `$VERSION` | usually just take the newest one! Some releases are marked as pre-releases, though, so if you want to be on the safe side, take the "Latest release"
 `$OS` | one of `Linux`, `FreeBSD` and `Mac`. Pick you operating system :)
 `$ARCH` | one of `x86_64_avx2`, `x86_64_sse4` and `x86_64`. If you have a very new processor, try the `_avx2` package, otherwise use the `_sse4` package. In case that also doesn't work, take the general 64bit package (`x86_64`).
-`$EXT` | TODO
+`$EXT` | *see below*
 
 
 ## GNU/Linux
