@@ -33,9 +33,6 @@ variable   | explanation
 
 ## GNU/Linux
 
-### Distribution package
-
-
 Distribution | extension
 -------------|----------
 Ubuntu, Debian, MINT, Devuan... | `.deb`
@@ -47,3 +44,10 @@ If you have administrator privileges, you can install the system specific packag
 
 The generic Linux packages are compiled on a special system to support the largest subset of all available (and still supported versions) out there.   
 
+## macOS
+
+TODO
+
+## FreeBSD
+
+TODO
