@@ -3,7 +3,7 @@ This page contains links to databases that are pre-formatted for use with Lambda
 ## for lambda-1.9.2
 Database       |    Date    | Tax | Download Size | Unpacked Size  | RAM during build |
 ---------------|------------|:---:|--------------:|---------------:|-----------------:|
-[⇩ NR](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda192/20170126/nr.lambda.tar.gz) | 20170126   | ☑ |            70GB | 164GB          |  400GB           |
+[⇩ NR](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda192/20170126/nr.lambda.tar.gz) | 20170126   | 72% |            70GB | 164GB          |  400GB           |
 Uniref100      | 20170208   |      |               |                |                  |
 Uniref90       | 20170208   |      |               |                |                  |
 Uniref50       | 20170208   |      |               |                |                  |
@@ -12,7 +12,7 @@ Uniprot Sprot  | 20170208   |      |               |                |           
 
 * **Unpack** the file after download with `tar xf FILE.lambda.tar.gz`. The resulting `.lambda` directory is the index.
 
-* **Tax**onomy information is included in some of the indexes, see [[Taxonomic Workflows]] for more information.
+* **Tax**onomy information is included in some of the indexes (% of identified sequences given], see [[Taxonomic Workflows]] for more information.
 
 * **Memory usage** during search is usually `Unpacked Size + size of your query file + 10%`. The "RAM during build" information is just for comparison with other indexes and not relevant to you if you don't index yourself.
 
