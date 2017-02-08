@@ -1,18 +1,20 @@
 This page contains links to databases that are pre-formatted for use with Lambda (so that you don't have to index them yourself). If you have created indexes yourself and would like to share them, just send me a link. If you cannot index a database for RAM reasons, I can also index it for you and reference it here.
 
 ### for lambda-1.9.2
-Database       |    Date    | Link | Download Size | Unpacked Size  | RAM during build |
----------------|------------|:-----|--------------:|---------------:|-----------------:|
-NR             | 20170126   |      |               | 164GB          |  400GB           |
+Database       |    Date    | Tax | Download Size | Unpacked Size  | RAM during build |
+---------------|------------|:---:|--------------:|---------------:|-----------------:|
+[⇩ NR](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda192/20170126/nr.lambda.tar.gz) | 20170126   | ☑ |            70GB | 164GB          |  400GB           |
 Uniref100      | 20170208   |      |               |                |                  |
 Uniref90       | 20170208   |      |               |                |                  |
 Uniref50       | 20170208   |      |               |                |                  |
 Uniprot Trembl | 20170208   |      |               |                |                  |
 Uniprot Sprot  | 20170208   |      |               |                |                  |
 
-**RAM during build** is just an information for comparison with other indexes of similar size. The amount of RAM you need during a search is usually `Unpacked Size + size of your query file + 10%`.
+**Unpack** the file after download with `tar xf FILE.lambda.tar.gz`. The resulting `.lambda` directory is the index.
 
-The indexes here contain all the data required for [[Taxonomic Workflows]].
+**Tax**onomy information is included in some of the indexes, see [[Taxonomic Workflows]] for more information.
+
+**Memory usage** during search is usually `Unpacked Size + size of your query file + 10%`. The "RAM during build" information is just for comparison with other indexes and not relevant to you if you don't index yourself.
 
 ### for lambda-0.9.* and lambda-1.0.*
 
