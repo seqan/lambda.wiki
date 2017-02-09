@@ -7,7 +7,7 @@ Database       |    Date    | Tax | Download Size | Unpacked Size  |
 [⇩ Uniref100](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda192/20170208/uniref100.lambda.tar.gz) | 20170208   | ☐ |       62GB   |       140GB    |
 [⇩ Uniref90](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda192/20170208/uniref90.lambda.tar.gz) | 20170208   | ☐ |       32GB   |       66GB   |
 [⇩ Uniref50](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda192/20170208/uniref50.lambda.tar.gz) | 20170208   | ☐      |       12GB   |        25GB   |
-Uniprot Trembl | 20170209   |      |               |                |
+[⇩ Uniprot Trembl](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda192/20170209/uniprot_trembl.lambda.tar.gz)  | 20170209   | ☐ |      43GB   |     98GB    |
 [⇩ Uniprot Sprot](http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda192/20170209/uniprot_sprot.lambda.tar.gz)   | 20170209   | ☑ |         0.3GB |    0.9GB     |
 
 * **Unpack** the file after download with `tar xf FILE.lambda.tar.gz`. The resulting `.lambda` directory is the index.
