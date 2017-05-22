@@ -8,8 +8,8 @@
   * [[Examples|Example command lines]]
   * [[Indexes|Pre-built database indexes]]
   * [[Output Formats]]
-   * [[BLAST|BLAST Output Formats]]
-   * [[SAMTOOLS|SAMTOOLS Output Formats]]
+    * [[BLAST|BLAST Output Formats]]
+    * [[SAMTOOLS|SAMTOOLS Output Formats]]
   * [[Taxonomic Workflows]]
   * [[Privacy]]
 
