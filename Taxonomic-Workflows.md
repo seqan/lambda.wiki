@@ -14,9 +14,9 @@ You only need to do this once:
 1. Make sure your subject sequences contain **accession numbers**; GIs are not supported. The following accession numbers are automatically detected and extracted from fasta/fastq headers:
     * UniProt ([more information](http://www.uniprot.org/help/accession_numbers))
     * NCBI nucl, NCBI prot, NCBI wgs and NCBI mga ([more information](https://www.ncbi.nlm.nih.gov/Sequin/acc.html))
-    * Refseq ([more information](https://www.ncbi.nlm.nih.gov/books/NBK21091/table/ch18.T.refseq_accession_numbers_and_mole/?report=objectonly)) **supported since `lambda-1.9.3`**
-    * UniParc **supported since `lambda-1.9.3`**
-1. Download a mapping file from the [NCBI](ftp://ftp.ncbi.nlm.nih.gov/pub/taxonomy/accession2taxid/) (make sure it's the correct one).
+    * Refseq ([more information](https://www.ncbi.nlm.nih.gov/books/NBK21091/table/ch18.T.refseq_accession_numbers_and_mole/?report=objectonly)) *(supported since `lambda-1.9.3`)*
+    * UniParc *(supported since `lambda-1.9.3`)*
+1. Download a mapping file from the [NCBI](ftp://ftp.ncbi.nlm.nih.gov/pub/taxonomy/accession2taxid/) (make sure it's the correct one) or from [UniProt](ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/idmapping/idmapping.dat.gz) *(UniProt supported since `lambda-1.9.3`)*.
 1. Rebuild your index, but add `--acc-tax-map /path/to/file.accession2taxid[.gz]` (you don't have to unzip the file).
     * Building the new index will take longer, but it only increases the index's size by a few MBs.
     * If LAMBDA fails to assign most of your sequences to taxa, it will warn you!
