@@ -1,4 +1,4 @@
-Since version 2.3.0 of the SeqAn library (which lambda uses extensively) applications can check SeqAn servers for application updates, this includes stable lambda versions since `1.0.2` and experimental versions since `1.9.3`. The functionality helps getting new versions out to users faster. It is also used to inform application developers of new versions of the SeqAn library which means that applications ship with less bugs.
+Since version 2.3.0 of the SeqAn library (which lambda uses extensively) applications can check SeqAn servers for application updates, this includes stable lambda versions since `1.0.2` and experimental versions since `1.9.3`. The functionality helps getting new versions out to users faster by suggesting an update (if available). It is also used to inform application developers of new versions of the SeqAn library which means that applications ship with less bugs.
 
 The process of checking for a new version happens when you start lambda, but at most once a day. This involves transmitting the following information to the SeqAn server:
   * The lambda version used and the SeqAn version that lambda was built with.
