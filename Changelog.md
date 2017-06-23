@@ -1,3 +1,41 @@
+## Version 1.9.3 [2017/06/XX]  *experimental*
+
+  - everything from 1.0.2, including checks for updates
+
+### features
+  - faster searches through
+     - two-step extensions for short reads ([#36](seqan/lambda/issues/36))
+     - use of SIMD for short reads ([#89](seqan/lambda/issues/89))
+  - smaller indexes again, approx. the size before 1.9.2 ([#93](seqan/lambda/issues/93))
+  - species annotation ([#76](seqan/lambda/issues/76)):
+    - support extracting RefSeq and UniParc accession IDs
+    - support for UniProt `.dat` mapping files in addition to NCBI's `.accession2taxid`
+   
+### bug-fixes and minor changes 
+  - the expected memory usage is pre-calculated and checked against available ([#86](seqan/lambda/issues/86))
+  - fixed subject position error in some matches in `1.9.0 - 1.9.2` ([#87](seqan/lambda/issues/87))
+  - stricter parameter checking that prevents wrong usage with obscure errors ([#92](seqan/lambda/issues/92))
+  - better exception handling ([#100](seqan/lambda/issues/100))
+  - some fixes to BLASTN mode ([#95](seqan/lambda/issues/95), [#102](seqan/lambda/issues/102))
+
+### compatibility
+
+  - the on-disk index format has changed and is **not compatible to any previous version**
+  - requires `seqan-2.3.1`
+
+## Version 1.0.2 [2017/06/XX] *stable*
+
+### features
+  - lambda now informs you if updates are available, see [[Privacy]] for more details ([#97](seqan/lambda/issues/97))
+
+### bug-fixes and minor changes
+
+  - various fixes from new SeqAn versions
+
+### compatibility
+  - both the interface and the generated index files are fully compatible to the `0.9.*` and `1.0.*` series
+  - requires `seqan-2.2.0`
+
 ## Version 1.9.2 [2017/01/10]  *experimental*
 
   - everything from 1.0.1
