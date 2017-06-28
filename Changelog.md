@@ -2,21 +2,23 @@
 
   - everything from 1.0.2, including checks for updates
 
-### features
+### features and usability improvements
   - faster searches through
      - two-step extensions for short reads ([#36](seqan/lambda/issues/36))
      - use of SIMD for short reads ([#89](seqan/lambda/issues/89))
   - smaller indexes again, approx. the size before 1.9.2 ([#93](seqan/lambda/issues/93))
   - species annotation ([#76](seqan/lambda/issues/76)):
-    - support extracting RefSeq and UniParc accession IDs
+    - support for extracting RefSeq and UniParc accession IDs
     - support for UniProt `.dat` mapping files in addition to NCBI's `.accession2taxid`
+  - the expected memory usage is pre-calculated and checked against available ([#86](seqan/lambda/issues/86))
    
 ### bug-fixes and minor changes 
-  - the expected memory usage is pre-calculated and checked against available ([#86](seqan/lambda/issues/86))
   - fixed subject position error in some matches in `1.9.0 - 1.9.2` ([#87](seqan/lambda/issues/87))
   - stricter parameter checking that prevents wrong usage with obscure errors ([#92](seqan/lambda/issues/92))
   - better exception handling ([#100](seqan/lambda/issues/100))
   - some fixes to BLASTN mode ([#95](seqan/lambda/issues/95), [#102](seqan/lambda/issues/102))
+  - rare crash on FreeBSD 
+  - stack overflow on long exact matches (especially BLASTP, BLASTN)
 
 ### compatibility
 
