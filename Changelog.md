@@ -16,7 +16,7 @@
   - fixed subject position error in some matches in `1.9.0 - 1.9.2` ([#87](seqan/lambda/issues/87))
   - stricter parameter checking that prevents wrong usage with obscure errors ([#92](seqan/lambda/issues/92))
   - better exception handling ([#100](seqan/lambda/issues/100))
-  - some fixes to BLASTN mode ([#95](seqan/lambda/issues/95), [#102](seqan/lambda/issues/102))
+  - some fixes to BLASTN and TBLASTX modes ([#95](seqan/lambda/issues/95), [#102](seqan/lambda/issues/102), [#104](seqan/lambda/issues/104))
   - rare crash on FreeBSD 
   - stack overflow on long exact matches (especially BLASTP, BLASTN)
 
