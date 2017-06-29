@@ -1,4 +1,4 @@
-## Version 1.9.3 [2017/06/XX]  *experimental*
+## Version 1.9.3 [2017/06/29]  *experimental*
 
   - everything from 1.0.2, including checks for updates
 
@@ -23,7 +23,7 @@
 ### compatibility
 
   - the on-disk index format has changed and is **not compatible to any previous version**
-  - requires `seqan-2.3.1`
+  - requires `seqan >= 2.3.1`
 
 ## Version 1.0.2 [2017/06/29] *stable*
 
