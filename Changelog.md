@@ -25,7 +25,7 @@
   - the on-disk index format has changed and is **not compatible to any previous version**
   - requires `seqan-2.3.1`
 
-## Version 1.0.2 [2017/06/XX] *stable*
+## Version 1.0.2 [2017/06/29] *stable*
 
 ### features
   - lambda now informs you if updates are available, see [[Privacy]] for more details ([#97](seqan/lambda/issues/97))
