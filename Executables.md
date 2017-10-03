@@ -1,4 +1,4 @@
-If for some reason none of the following binaries work, you can [build Lambda from source](building from source). This will also result in executables optimized for your specific platform.
+If for some reason none of the following binaries work, you can [build Lambda from source](building-from-source). This will also result in executables optimized for your specific platform.
 
 # Downstream packages
 
