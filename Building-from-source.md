@@ -1,16 +1,60 @@
+### Versions
+
+This is a overview of the main versions of Lambda:
+
+<table>
+<col width="30%" />
+<col width="10%" />
+<col width="25%" />
+<col width="15%" />
+<col width="15%" />
+<thead>
+<tr class="header">
+<th align="left">Repository</th>
+<th align="left">Branch</th>
+<th align="left">Description</th>
+<th align="left">Versions</th>
+<th align="left">Build state</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left"><a href="https://github.com/seqan/lambda/">github.com/seqan/lambda</a></td>
+<td align="left"><a href="https://github.com/seqan/lambda/tree/master">master</a></td>
+<td align="left">stable (recommended)</td>
+<td align="left"><code>0.9.* - 1.0.*</code></td>
+<td align="left"><a href="https://travis-ci.org/seqan/lambda"><img src="https://travis-ci.org/seqan/lambda.svg?branch=master"></a></td>
+</tr>
+<tr class="even">
+<td align="left"><a href="https://github.com/seqan/lambda/">github.com/seqan/lambda</a></td>
+<td align="left"><a href="https://github.com/seqan/lambda/tree/lambda-next">lambda-next</a></td>
+<td align="left">experimental</td>
+<td align="left"><code>1.9.* - 2.0.*</code></td>
+<td align="left"><a href="https://travis-ci.org/seqan/lambda"><img src="https://travis-ci.org/seqan/lambda.svg?branch=lambda-next"></a></td>
+</tr>
+<tr class="odd">
+<td align="left"><a href="https://github.com/h-2/seqan/">github.com/h-2/seqan/</a></td>
+<td align="left"><a href="https://github.com/h-2/seqan/tree/feature/lambda">feature/lambda</a></td>
+<td align="left">initially published</td>
+<td align="left"><code>0.4.*</code></td>
+<td align="left"></td>
+</tr>
+</tbody>
+</table>
+
 ### Getting the source
 
-Either download the source from the [releases] (https://github.com/seqan/lambda/releases) page as `lambda-lambda-vX.Y.Z.tar.gz` and unzip the file:
+Either download the source from the [releases](https://github.com/seqan/lambda/releases) page as `lambda-lambda-vX.Y.Z.tar.gz` and unzip the file:
 ```bash
 % tar xzf lambda-lambda-vX.Y.Z.tar.gz
 ```
 
-*Or* check out the master branch with git:
+*Or* check out the desired branch with git:
 ```bash
-% git clone --recursive https://github.com/seqan/lambda.git
+% git clone --recursive [-b BRANCHNAME] https://github.com/seqan/lambda.git
 ```
 
-The master branch *should* always be in a buildable state, unless this indicator is red: ![Travis CI build status](https://travis-ci.org/seqan/lambda.svg?branch=master) [in that case use the latest release!]
+Before you checkout the branch, make sure that it is in a buildable state [green indicator in the table above]. If not use the latest release!
 
 If you want to use a locally installed version of the SeqAn library, remove the `--recursive` from the call.
 
