@@ -16,7 +16,7 @@ Welcome to the Lambda documention!
   * [[Output Format|Output Formats]] documentation and tuning guide.
     * [[BLAST|BLAST Output Formats]]
     * [[SAMTOOLS|SAMTOOLS Output Formats]]
-  * Documentation on Lambnda's flags for use in [[Taxonomic Workflows]].
+  * Documentation on Lambda's flags for use in [[Taxonomic Workflows]].
 
 
 ### Staying up to date
