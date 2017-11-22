@@ -1,4 +1,4 @@
-[[Introduction]]
+[[Introduction|Home]]
 
 ### About
   * [[FAQ|Frequently Asked Questions]]
