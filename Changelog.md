@@ -1,5 +1,24 @@
 ## Version 1.9.3 [2017/06/29]  *experimental*
 
+### features and usability improvements
+
+  - all new single-executable interface with sub-commands (like `git`); see the [[LAMBDA → lambda2-guide]]
+     - the executable is now called `lambda2`
+     - the subcommands `mkindexp`, `mkindexn`, `searchp` and `searchn` are currently supported
+     - the `-p/--program` parameter has disappeared, instead one chooses via the command between nucleotide and protein search
+     - many options are now auto-detected from the files, including all index-options and the source alphabets (DNA vs AminoAcid)
+     - all short options are now single-letter, some short-options where removed
+  - man-pages are now automatically generated and included in the packages
+  - generic and optimised binaries are now shipped within the same package and automatically selected
+
+### compatibility
+
+  - the command line interface has changed considerably, please see the [[LAMBDA → lambda2-guide]]
+  - the on-disk index format is compatible to 1.9.2
+  - requires `seqan >= 2.3.1`
+
+## Version 1.9.3 [2017/06/29]  *experimental*
+
   - everything from 1.0.2, including checks for updates
 
 ### features and usability improvements
