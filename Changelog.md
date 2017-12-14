@@ -1,4 +1,4 @@
-## Version 1.9.3 [2017/06/29]  *experimental*
+## Version 1.9.4 [2017/12/19]  *experimental*
 
 ### features and usability improvements
 
@@ -14,7 +14,7 @@
 ### compatibility
 
   - the command line interface has changed considerably, please see the [[LAMBDA → lambda2-guide]]
-  - the on-disk index format is compatible to 1.9.2
+  - the on-disk index format is compatible to 1.9.3
   - requires `seqan >= 2.3.1`
 
 ## Version 1.9.3 [2017/06/29]  *experimental*
