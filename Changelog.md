@@ -2,12 +2,12 @@
 
 ### features and usability improvements
 
-  - all new single-executable interface with sub-commands (like `git`); see the [[LAMBDA → lambda2-guide]]
+  - all new single-executable interface with sub-commands (like `git`); see the [[LAMBDA → lambda2-guide]] ([#88](seqan/lambda/issues/88), [#94](seqan/lambda/issues/94))
      - the executable is now called `lambda2`
      - the subcommands `mkindexp`, `mkindexn`, `searchp` and `searchn` are currently supported
-     - the `-p/--program` parameter has disappeared, instead one chooses via the command between nucleotide and protein search
-     - many options are now auto-detected from the files, including all index-options and the source alphabets (DNA vs AminoAcid)
-     - all short options are now single-letter, some short-options where removed
+     - the `-p/--program` parameter has disappeared, instead one chooses via the command between nucleotide and protein search ([#96](seqan/lambda/issues/96))
+     - many options are now auto-detected from the files, including all index-options and the source alphabets (DNA vs AminoAcid) ([#6](seqan/lambda/issues/6), [#60](seqan/lambda/issues/60))
+     - all short options are now single-letter, some short-options where removed ([#108](seqan/lambda/issues/108))
   - man-pages are now automatically generated and included in the packages
   - generic and optimised binaries are now shipped within the same package and automatically selected
 
