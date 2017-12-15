@@ -1,5 +1,20 @@
 This page contains links to databases that are pre-formatted for use with Lambda (so that you don't have to index them yourself). If you have created indexes yourself and would like to share them, just send me a link. If you cannot index a database for RAM reasons, I can also index it for you and reference it here.
 
+## for lambda ≥ 1.9.3
+Database       |    Date    | Tax | Download Size | Unpacked Size  |
+---------------|------------|:---:|--------------:|---------------:|
+NR                                                                                                                  | 20171205   | ☑ |    GB |     GB |
+[⇩ Uniref100](     http://ftp.imp.fu-berlin.de/pub/lambda/index/generation/1/20171205/uniref100.lambda.tar.gz)      | 20171205   | ☐ |  75GB |  137GB |
+[⇩ Uniref90](      http://ftp.imp.fu-berlin.de/pub/lambda/index/generation/1/20171205/uniref90.lambda.tar.gz)       | 20171205   | ☐ |  40GB |   64GB |
+[⇩ Uniref50](      http://ftp.imp.fu-berlin.de/pub/lambda/index/generation/1/20171205/uniref50.lambda.tar.gz)       | 20171205   | ☐ |  16GB |   25GB |
+[⇩ Uniprot Trembl](http://ftp.imp.fu-berlin.de/pub/lambda/index/generation/1/20171205/uniprot_trembl.lambda.tar.gz) | 20171205   | ☐ |  54GB |   98GB |
+[⇩ Uniprot Sprot]( http://ftp.imp.fu-berlin.de/pub/lambda/index/generation/1/20171205/uniprot_sprot.lambda.tar.gz)  | 20171205   | ☑ | 0.3GB |  0.7GB |
+* **Unpack** the file after download with `tar xf FILE.lambda.tar.gz`. The resulting `.lambda` directory is the index.
+
+* **Tax**onomy information is included in some of the indexes, see [[Taxonomic Workflows]] for more information.
+
+* **Memory usage** during search is usually `Unpacked Size + size-of-query-file ± 10%`. The memory usage during the creation of the indexes was higher, around `2.5 * Unpacked Size`.
+
 ## for lambda-1.9.2
 Database       |    Date    | Tax | Download Size | Unpacked Size  |
 ---------------|------------|:---:|--------------:|---------------:|
