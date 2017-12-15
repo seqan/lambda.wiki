@@ -2,12 +2,12 @@
 
 ### features and usability improvements
 
-  - all new single-executable interface with sub-commands (like `git`); see the [[LAMBDA → lambda2-guide]] ([#88](seqan/lambda/issues/88), [#94](seqan/lambda/issues/94))
+  - all new single-executable interface with sub-commands (like `git`); see the [[LAMBDA → lambda2-guide]] ([#88](https://github.com/seqan/lambda/issues/88), [#94](https://github.com/seqan/lambda/issues/94))
      - the executable is now called `lambda2`
      - the subcommands `mkindexp`, `mkindexn`, `searchp` and `searchn` are currently supported
-     - the `-p/--program` parameter has disappeared, instead one chooses via the command between nucleotide and protein search ([#96](seqan/lambda/issues/96))
-     - many options are now auto-detected from the files, including all index-options and the source alphabets (DNA vs AminoAcid) ([#6](seqan/lambda/issues/6), [#60](seqan/lambda/issues/60))
-     - all short options are now single-letter, some short-options where removed ([#108](seqan/lambda/issues/108))
+     - the `-p/--program` parameter has disappeared, instead one chooses via the command between nucleotide and protein search ([#96](https://github.com/seqan/lambda/issues/96))
+     - many options are now auto-detected from the files, including all index-options and the source alphabets (DNA vs AminoAcid) ([#6](https://github.com/seqan/lambda/issues/6), [#60](https://github.com/seqan/lambda/issues/60))
+     - all short options are now single-letter, some short-options where removed ([#108](https://github.com/seqan/lambda/issues/108))
   - man-pages are now automatically generated and included in the packages
   - generic and optimised binaries are now shipped within the same package and automatically selected
 
@@ -23,19 +23,19 @@
 
 ### features and usability improvements
   - faster searches through
-     - two-step extensions for short reads ([#36](seqan/lambda/issues/36))
-     - use of SIMD for short reads ([#89](seqan/lambda/issues/89))
-  - smaller indexes again, approx. the size before 1.9.2 ([#93](seqan/lambda/issues/93))
-  - species annotation ([#76](seqan/lambda/issues/76)):
+     - two-step extensions for short reads ([#36](https://github.com/seqan/lambda/issues/36))
+     - use of SIMD for short reads ([#89](https://github.com/seqan/lambda/issues/89))
+  - smaller indexes again, approx. the size before 1.9.2 ([#93](https://github.com/seqan/lambda/issues/93))
+  - species annotation ([#76](https://github.com/seqan/lambda/issues/76)):
     - support for extracting RefSeq and UniParc accession IDs
     - support for UniProt `.dat` mapping files in addition to NCBI's `.accession2taxid`
-  - the expected memory usage is pre-calculated and checked against available ([#86](seqan/lambda/issues/86))
+  - the expected memory usage is pre-calculated and checked against available ([#86](https://github.com/seqan/lambda/issues/86))
    
 ### bug-fixes and minor changes 
-  - fixed subject position error in some matches in `1.9.0 - 1.9.2` ([#87](seqan/lambda/issues/87))
-  - stricter parameter checking that prevents wrong usage with obscure errors ([#92](seqan/lambda/issues/92))
-  - better exception handling ([#100](seqan/lambda/issues/100))
-  - some fixes to BLASTN and TBLASTX modes ([#95](seqan/lambda/issues/95), [#102](seqan/lambda/issues/102), [#104](seqan/lambda/issues/104))
+  - fixed subject position error in some matches in `1.9.0 - 1.9.2` ([#87](https://github.com/seqan/lambda/issues/87))
+  - stricter parameter checking that prevents wrong usage with obscure errors ([#92](https://github.com/seqan/lambda/issues/92))
+  - better exception handling ([#100](https://github.com/seqan/lambda/issues/100))
+  - some fixes to BLASTN and TBLASTX modes ([#95](https://github.com/seqan/lambda/issues/95), [#102](https://github.com/seqan/lambda/issues/102), [#104](https://github.com/seqan/lambda/issues/104))
   - rare crash on FreeBSD 
   - stack overflow on long exact matches (especially BLASTP, BLASTN)
 
@@ -47,7 +47,7 @@
 ## Version 1.0.2 [2017/06/29] *stable*
 
 ### features
-  - lambda now informs you if updates are available, see [[Privacy]] for more details ([#97](seqan/lambda/issues/97))
+  - lambda now informs you if updates are available, see [[Privacy]] for more details ([#97](https://github.com/seqan/lambda/issues/97))
 
 ### bug-fixes and minor changes
 
@@ -62,20 +62,20 @@
   - everything from 1.0.1
 
 ### features
-  - SIMD parallelization for short query sequences, e.g. Illumina; *not yet default* ([#58](seqan/lambda/issues/58))
-  - species annotation of subject sequences, see [[Taxonomic Workflows]] ([#63](seqan/lambda/issues/63))
-  - compile time option that enables larger protein databases sequences ([#70](seqan/lambda/issues/70))
-  - bi-directional indexes supported; *not yet default* ([#74](seqan/lambda/issues/74))
-  - taxonomic binning, see [[Taxonomic Workflows]] ([#77](seqan/lambda/issues/77))
+  - SIMD parallelization for short query sequences, e.g. Illumina; *not yet default* ([#58](https://github.com/seqan/lambda/issues/58))
+  - species annotation of subject sequences, see [[Taxonomic Workflows]] ([#63](https://github.com/seqan/lambda/issues/63))
+  - compile time option that enables larger protein databases sequences ([#70](https://github.com/seqan/lambda/issues/70))
+  - bi-directional indexes supported; *not yet default* ([#74](https://github.com/seqan/lambda/issues/74))
+  - taxonomic binning, see [[Taxonomic Workflows]] ([#77](https://github.com/seqan/lambda/issues/77))
 
 
 ### bug-fixes and minor changes 
-  - crash when encountering input sequences that are shorter than a seed ([#66](seqan/lambda/issues/66))
+  - crash when encountering input sequences that are shorter than a seed ([#66](https://github.com/seqan/lambda/issues/66))
 
 ### compatibility
 
   - the on-disk index format has changed and is **not compatible to any previous version**
-  - some of the optional `--sam-bam-tags` were renamed, see the [[wiki|SAMTOOLS-Output-Formats#optional-tags]] ([#79](seqan/lambda/issues/79))
+  - some of the optional `--sam-bam-tags` were renamed, see the [[wiki|SAMTOOLS-Output-Formats#optional-tags]] ([#79](https://github.com/seqan/lambda/issues/79))
   - requires `seqan-2.3.1`
 
 ## Version 1.0.1 [2017/01/09] *stable*
@@ -84,9 +84,9 @@
   - can use `.sam` and `.bam` also as sequence input (via `seqan-2.3`)
 
 ### bug-fixes and minor changes 
-  - minor spelling and documentation fixes ([#65](seqan/lambda/pull/65))
-  - make Lambda build on 32bit platforms ([#68](seqan/lambda/issues/68))
-  - make `Release` the default `CMAKE_BUILD_TYPE` again -- If you built Lambda yourself and you didn't set this, please rebuild ([#71](seqan/lambda/pull/71))
+  - minor spelling and documentation fixes ([#65](https://github.com/seqan/lambda/pull/65))
+  - make Lambda build on 32bit platforms ([#68](https://github.com/seqan/lambda/issues/68))
+  - make `Release` the default `CMAKE_BUILD_TYPE` again -- If you built Lambda yourself and you didn't set this, please rebuild ([#71](https://github.com/seqan/lambda/pull/71))
 
 ### infrastructure
   - Lambda is now available in Debian as [`lambda-align`](https://packages.debian.org/search?searchon=names&keywords=lambda-align)
@@ -99,34 +99,34 @@
 ## Version 1.9.1 [2016/08/19] *experimental*
 
 ### bug-fixes and minor changes
-  - fix SAM and BAM output ([#61](/seqan/lambda/issues/61))
+  - fix SAM and BAM output ([#61](/https://github.com/seqan/lambda/issues/61))
 
 ## Version 1.9.0 [2016/08/18] *experimental*
 
 ### major changes
-  - new variable length seeding and new seeding strategy, much faster ([#17](/seqan/lambda/issues/17))
-  - new FM index with [EPR dictionaries](http://arxiv.org/pdf/1608.02413.pdf) (faster, but bigger) ([#57](/seqan/lambda/issues/57))
-  - early support for SIMD operations in extension phase (only faster for small reads) ([#58](/seqan/lambda/issues/58))
-  - new database/index format, files now moved to sub-directory, better diagnostics ([#7](/seqan/lambda/issues/7))
+  - new variable length seeding and new seeding strategy, much faster ([#17](/https://github.com/seqan/lambda/issues/17))
+  - new FM index with [EPR dictionaries](http://arxiv.org/pdf/1608.02413.pdf) (faster, but bigger) ([#57](/https://github.com/seqan/lambda/issues/57))
+  - early support for SIMD operations in extension phase (only faster for small reads) ([#58](/https://github.com/seqan/lambda/issues/58))
+  - new database/index format, files now moved to sub-directory, better diagnostics ([#7](/https://github.com/seqan/lambda/issues/7))
 
 ### compatibility
-  - support for `.seg` files and masking was removed, it yielded poor results and is superseded by variable length seeding  ([#47](/seqan/lambda/issues/47))
-  - the new index format is incompatible to previous releases and it now uses the `-i` parameter ([#7](/seqan/lambda/issues/7))
+  - support for `.seg` files and masking was removed, it yielded poor results and is superseded by variable length seeding  ([#47](/https://github.com/seqan/lambda/issues/47))
+  - the new index format is incompatible to previous releases and it now uses the `-i` parameter ([#7](/https://github.com/seqan/lambda/issues/7))
   - both, the command line options and the index-format are subject to change during the `1.9.*` cycle!
   
 
 ## Version 1.0.0 [2016/08/18] *stable*
 
 ### bug-fixes and minor changes
-  - wrong handling of empty databases or such with empty sequences ([#54](/seqan/lambda/issues/54))
+  - wrong handling of empty databases or such with empty sequences ([#54](/https://github.com/seqan/lambda/issues/54))
 
 ### infrastructure
-  - removed the git-subtree and retroactively replaced it with git submodule ([#55](/seqan/lambda/issues/55))
+  - removed the git-subtree and retroactively replaced it with git submodule ([#55](/https://github.com/seqan/lambda/issues/55))
     - much smaller repository to clone, if you still want SeqAn with Lambda, add `--recursive`
     - the `1.0.*` series now depends on `SeqAn-2.2.0` and not any longer on a development version
     - previous git clones have been invalidated and must be forced-pulled or newly cloned
-  - significant decrease in binary size (6.3MB vs 30MB) and compile time (1.5m vs 10m) ([#49](/seqan/lambda/issues/49))
-  - improved continuous integration ([#52](/seqan/lambda/issues/42))
+  - significant decrease in binary size (6.3MB vs 30MB) and compile time (1.5m vs 10m) ([#49](/https://github.com/seqan/lambda/issues/49))
+  - improved continuous integration ([#52](/https://github.com/seqan/lambda/issues/42))
 
 ### compatibility
   - both the interface and the generated index files are fully compatible to the `0.9.*` series
@@ -134,56 +134,56 @@
 ## Version 0.9.4 [2016/04/08]
 
 ### new features
-  - support for soft-clipping in SAM/BAM IO via `--sam-bam-clip` ([#43](/seqan/lambda/issues/43))
+  - support for soft-clipping in SAM/BAM IO via `--sam-bam-clip` ([#43](/https://github.com/seqan/lambda/issues/43))
 
 ### bug-fixes and minor changes
-  - missing or redundant hard-clip indicators in SAM/BAM cigar strings ([#51](/seqan/lambda/issues/51))
+  - missing or redundant hard-clip indicators in SAM/BAM cigar strings ([#51](/https://github.com/seqan/lambda/issues/51))
 
 ### infrastructure
-  - LLVM/Clang compiler >= 3.8.0 now supported ([#27](/seqan/lambda/issues/27))
-  - reduced build times on GCC via parallelization ([#45](/seqan/lambda/issues/45))
-  - continuous integration for OS X ([#46](/seqan/lambda/issues/46))
-  - OpenBSD is now supported as platform (although slower than other Unixes) ([#48](/seqan/lambda/issues/48))
-  - Intel Compiler >= 16.0.2 now supported ([#50](/seqan/lambda/issues/50))
+  - LLVM/Clang compiler >= 3.8.0 now supported ([#27](/https://github.com/seqan/lambda/issues/27))
+  - reduced build times on GCC via parallelization ([#45](/https://github.com/seqan/lambda/issues/45))
+  - continuous integration for OS X ([#46](/https://github.com/seqan/lambda/issues/46))
+  - OpenBSD is now supported as platform (although slower than other Unixes) ([#48](/https://github.com/seqan/lambda/issues/48))
+  - Intel Compiler >= 16.0.2 now supported ([#50](/https://github.com/seqan/lambda/issues/50))
 
 ## Version 0.9.3 [2015/12/11]
 
 ### infrastructure
-  - added app tests ([#14](/seqan/lambda/issues/14))
-  - added continuous integration via travis ([#39](/seqan/lambda/issues/39))
+  - added app tests ([#14](/https://github.com/seqan/lambda/issues/14))
+  - added continuous integration via travis ([#39](/https://github.com/seqan/lambda/issues/39))
 
 ### bug-fixes and minor changes
-  - using indexes that are read-only now works ([#38](/seqan/lambda/issues/38))
-  - fixed a crash in TBlastN-mode ([#40](/seqan/lambda/issues/40))
-  - fixed a crash in BlastN-mode in combination with suffix array index type ([#41](/seqan/lambda/issues/41))
+  - using indexes that are read-only now works ([#38](/https://github.com/seqan/lambda/issues/38))
+  - fixed a crash in TBlastN-mode ([#40](/https://github.com/seqan/lambda/issues/40))
+  - fixed a crash in BlastN-mode in combination with suffix array index type ([#41](/https://github.com/seqan/lambda/issues/41))
 
 ## Version 0.9.2 [2015/11/27]
 
 ### new features of `lambda`
 
-  - support for SAM and BAM output formats ([#15](/seqan/lambda/issues/15)), see also [[Output-Formats]]
+  - support for SAM and BAM output formats ([#15](/https://github.com/seqan/lambda/issues/15)), see also [[Output-Formats]]
 
 ### new features of `lambda_indexer`
 
-  - truncate subject IDs by default to save lots of space (can be deactivated) ([#37](/seqan/lambda/issues/37))
+  - truncate subject IDs by default to save lots of space (can be deactivated) ([#37](/https://github.com/seqan/lambda/issues/37))
 
 ### bug-fixes and minor changes
 
-  - using SEG files works again ([#33](/seqan/lambda/issues/33))
-  - compiler specific parts linked statically on Mac OS X ([#34](/seqan/lambda/issues/34))
-  - BLASTN indexes were incorrectly classified as old format ([#35](/seqan/lambda/issues/35))
-  - if an outdated index was detected the value 200 is returned by lambda, so scripts can automatically recreate indexes if using them fails ([#35](/seqan/lambda/issues/35))
+  - using SEG files works again ([#33](/https://github.com/seqan/lambda/issues/33))
+  - compiler specific parts linked statically on Mac OS X ([#34](/https://github.com/seqan/lambda/issues/34))
+  - BLASTN indexes were incorrectly classified as old format ([#35](/https://github.com/seqan/lambda/issues/35))
+  - if an outdated index was detected the value 200 is returned by lambda, so scripts can automatically recreate indexes if using them fails ([#35](/https://github.com/seqan/lambda/issues/35))
 
 
 ## Version 0.9.1 [2015/10/23]
 
 ### new features of `lambda`
 
-  - mmapped IO for the database enabling faster startup and memory sharing between instances ([#3](/seqan/lambda/issues/3))
+  - mmapped IO for the database enabling faster startup and memory sharing between instances ([#3](/https://github.com/seqan/lambda/issues/3))
 
 ### new features of `lambda_indexer`
 
-  - radixsort suffix array creation (originally by @meiers) resulting in over 30% less RAM and up to 30% speed-up ([#11](/seqan/lambda/issues/11))
+  - radixsort suffix array creation (originally by @meiers) resulting in over 30% less RAM and up to 30% speed-up ([#11](/https://github.com/seqan/lambda/issues/11))
 
 ### changes in command line interface of `lambda_indexer`
 
@@ -191,18 +191,18 @@
 
 ### bug-fixes and minor changes
 
-  - build in release mode by default ([#29](/seqan/lambda/issues/29))
-  - improved progress reporting during indexing ([#31](/seqan/lambda/issues/31))
-  - detect most cases where the index is incompatible ([#32](/seqan/lambda/issues/32))
+  - build in release mode by default ([#29](/https://github.com/seqan/lambda/issues/29))
+  - improved progress reporting during indexing ([#31](/https://github.com/seqan/lambda/issues/31))
+  - detect most cases where the index is incompatible ([#32](/https://github.com/seqan/lambda/issues/32))
 
 ## Version 0.9.0 [2015/09/14]
 
 ### new features
 
-  - ported to SeqAn 2.0 bringing in lots of smaller changes ([#1](/seqan/lambda/issues/1))
-  - support for column reordering and more columns in tabular output ([#2](/seqan/lambda/issues/2))
-  - gzipped and bzipped input and output files supported ([#19](/seqan/lambda/issues/19))
-  - some checks are performed on input data to detect wrong alphabets ([#21](/seqan/lambda/issues/21))
+  - ported to SeqAn 2.0 bringing in lots of smaller changes ([#1](/https://github.com/seqan/lambda/issues/1))
+  - support for column reordering and more columns in tabular output ([#2](/https://github.com/seqan/lambda/issues/2))
+  - gzipped and bzipped input and output files supported ([#19](/https://github.com/seqan/lambda/issues/19))
+  - some checks are performed on input data to detect wrong alphabets ([#21](/https://github.com/seqan/lambda/issues/21))
 
 ### compatibility
   - previously generated indexes are unfortunately **not compatible** with 0.9.*
@@ -213,11 +213,11 @@
 
 ### bug-fixes and minor changes
 
-  - error in man-page ([#5](/seqan/lambda/issues/5))
-  - erroneously report "unexpected extension failure" ([#9](/seqan/lambda/issues/9))
-  - crash in TBlastX mode ([#10](/seqan/lambda/issues/10))
-  - parameter for number of matches not working ([#13](/seqan/lambda/issues/13))
-  - crash when putative duplicates heuristic is turned off ([#22](/seqan/lambda/issues/22))
+  - error in man-page ([#5](/https://github.com/seqan/lambda/issues/5))
+  - erroneously report "unexpected extension failure" ([#9](/https://github.com/seqan/lambda/issues/9))
+  - crash in TBlastX mode ([#10](/https://github.com/seqan/lambda/issues/10))
+  - parameter for number of matches not working ([#13](/https://github.com/seqan/lambda/issues/13))
+  - crash when putative duplicates heuristic is turned off ([#22](/https://github.com/seqan/lambda/issues/22))
   - many small improvements to BlastIO
 
 ## Version 0.4.7 [2014/12/12]
