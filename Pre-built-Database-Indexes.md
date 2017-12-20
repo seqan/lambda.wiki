@@ -3,7 +3,7 @@ This page contains links to databases that are pre-formatted for use with Lambda
 ## for lambda ≥ 1.9.3
 Database       |    Date    | Tax | Download Size | Unpacked Size  |
 ---------------|------------|:---:|--------------:|---------------:|
-NR                                                                                                                  | 20171205   | ☑ |    GB |     GB |
+[⇩ NR](            http://ftp.imp.fu-berlin.de/pub/lambda/index/generation/1/20171205/nr.lambda.tar.gz)             | 20171205   | ☑ |  79GB |  151GB |
 [⇩ Uniref100](     http://ftp.imp.fu-berlin.de/pub/lambda/index/generation/1/20171205/uniref100.lambda.tar.gz)      | 20171205   | ☐ |  75GB |  137GB |
 [⇩ Uniref90](      http://ftp.imp.fu-berlin.de/pub/lambda/index/generation/1/20171205/uniref90.lambda.tar.gz)       | 20171205   | ☐ |  40GB |   64GB |
 [⇩ Uniref50](      http://ftp.imp.fu-berlin.de/pub/lambda/index/generation/1/20171205/uniref50.lambda.tar.gz)       | 20171205   | ☐ |  16GB |   25GB |
