@@ -7,7 +7,7 @@
      - the subcommands `mkindexp`, `mkindexn`, `searchp` and `searchn` are currently supported
      - the `-p/--program` parameter has disappeared, instead one chooses via the command between nucleotide and protein search ([#96](https://github.com/seqan/lambda/issues/96))
      - many options are now auto-detected from the files, including all index-options and the source alphabets (DNA vs AminoAcid) ([#6](https://github.com/seqan/lambda/issues/6), [#60](https://github.com/seqan/lambda/issues/60))
-     - all short options are now single-letter, some short-options where removed ([#108](https://github.com/seqan/lambda/issues/108))
+     - all short options are now single-letter, some short-options specifiers where removed ([#108](https://github.com/seqan/lambda/issues/108))
   - man-pages are now automatically generated and included in the packages
   - generic and optimised binaries are now shipped within the same package and automatically selected
 
@@ -16,6 +16,7 @@
   - the command line interface has changed considerably, please see the [[LAMBDA → lambda2-guide]]
   - the on-disk index format is compatible to 1.9.3
   - requires `seqan >= 2.3.1`
+  - compatible with C++17 if used with `seqan >= 2.4.0`
 
 ## Version 1.9.3 [2017/06/29]  *experimental*
 
