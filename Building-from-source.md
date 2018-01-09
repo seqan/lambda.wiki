@@ -17,20 +17,20 @@ This is a overview of the main versions of Lambda:
 <th align="left">Build state</th>
 </tr>
 </thead>
-<tbody>
 <tr class="odd">
 <td align="left"><a href="https://github.com/seqan/lambda/">github.com/seqan/lambda</a></td>
 <td align="left"><a href="https://github.com/seqan/lambda/tree/master">master</a></td>
-<td align="left">stable (recommended)</td>
-<td align="left"><code>0.9.* - 1.0.*</code></td>
-<td align="left"><a href="https://travis-ci.org/seqan/lambda"><img src="https://travis-ci.org/seqan/lambda.svg?branch=master"></a></td>
-</tr>
-<tr class="even">
-<td align="left"><a href="https://github.com/seqan/lambda/">github.com/seqan/lambda</a></td>
-<td align="left"><a href="https://github.com/seqan/lambda/tree/lambda-next">lambda-next</a></td>
 <td align="left">experimental</td>
 <td align="left"><code>1.9.* - 2.0.*</code></td>
-<td align="left"><a href="https://travis-ci.org/seqan/lambda"><img src="https://travis-ci.org/seqan/lambda.svg?branch=lambda-next"></a></td>
+<td align="left"><a href="https://travis-ci.org/seqan/lambda"><img src="https://travis-ci.org/seqan/lambda.svg?branch=master"></a></td>
+</tr>
+<tbody>
+<tr class="even">
+<td align="left"><a href="https://github.com/seqan/lambda/">github.com/seqan/lambda</a></td>
+<td align="left"><a href="https://github.com/seqan/lambda/tree/stable">stable</a></td>
+<td align="left">stable (recommended)</td>
+<td align="left"><code>0.9.* - 1.0.*</code></td>
+<td align="left"><a href="https://travis-ci.org/seqan/lambda"><img src="https://travis-ci.org/seqan/lambda.svg?branch=stable"></a></td>
 </tr>
 <tr class="odd">
 <td align="left"><a href="https://github.com/h-2/seqan/">github.com/h-2/seqan/</a></td>
@@ -61,7 +61,7 @@ If you want to use a locally installed version of the SeqAn library, remove the 
 ### Build requirements
 
   - **platforms:** Linux, FreeBSD, MacOS X or OpenBSD (only 64bit tested for each)
-  - **compilers:** `gcc ≥ 4.9.1`, `clang ≥ 3.8.0` or `icc ≥ 16.0.2` (GCC is recommended)
+  - **compilers:** `gcc ≥ 4.9.1`, `clang ≥ 3.8.0` or `icc ≥ 17.0.0` (GCC is recommended)
   - **cmake** ≥ 3.0.0
 
 Other platforms are currently not a priority, but I do accept patches if they don't break anything else.
