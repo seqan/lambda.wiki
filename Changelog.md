@@ -14,7 +14,8 @@
 
 ### bug fixes
 
-  - crash on empty query sequences, requires `seqan >= 2.4.0` ([#111](https://github.com/seqan/lambda/issues/111))
+  - crash on empty query sequences, fix requires `seqan >= 2.4.0` ([#111](https://github.com/seqan/lambda/issues/111))
+  - crash if output file is placed given in non-existent or non-writable directory ([#113](https://github.com/seqan/lambda/issues/113))
 
 ### compatibility
 
