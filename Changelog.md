@@ -1,4 +1,4 @@
-## Version 1.9.4 [2017/12/19]  *experimental*
+## Version 1.9.4 [2018/02/05]  *experimental*
 
 ### features and usability improvements
 
