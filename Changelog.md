@@ -1,3 +1,13 @@
+## Version 1.0.3 [2018/02/17]  *stable-branch*
+
+### bug-fixes and minor changes
+
+  - fix build with `seqan-2.4.0` ([#114](https://github.com/seqan/lambda/issues/114))
+
+### compatibility
+  - both the interface and the generated index files are fully compatible to the `0.9.*` and `1.0.*` series
+  - requires `seqan-2.2.0` or later; packages built from `seqan-2.4.0`
+
 ## Version 1.9.4 [2018/02/05]  *experimental*
 
 ### features and usability improvements
