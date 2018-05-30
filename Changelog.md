@@ -1,3 +1,22 @@
+## Version 1.9.5 [2018/05/30]  *experimental*
+
+### bug fixes
+
+  - BLASTN was broken ([#115](https://github.com/seqan/lambda/issues/115))
+  - wrong escaping of `"` and `'` in command line arguments ([#116](https://github.com/seqan/lambda/issues/116
+))
+  - mixed lower-case / upper-case letters led to error on indexing ([#117](https://github.com/seqan/lambda/issues/117))
+  - divide-by-zero with very small databases ([#118](https://github.com/seqan/lambda/issues/118))
+  - lca-computation error with some certain sequences that have no taxonomy information ([#119](https://github.com/seqan/lambda/issues/119))
+
+### compatibility
+
+  - the command line interface is identical to `lambda >= 1.9.4`
+  - the on-disk index format is compatible to `lambda >= 1.9.3`
+  - requires `seqan >= 2.3.1`; binary packages based on `seqan-2.4.0`
+  - compatible with C++17 if used with `seqan >= 2.4.0`
+
+
 ## Version 1.0.3 [2018/02/17]  *stable-branch*
 
 ### bug-fixes and minor changes
