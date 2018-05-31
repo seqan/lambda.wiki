@@ -36,8 +36,8 @@ For the *tabular* and *tabular with comments lines* formats you may specify the 
 | `frames`         | Query and subject frames separated by a '/'|         |
 | `qframe`         | Query frame                                |         |
 | `sframe`         | Subject frame                              |         |
-| `staxids`        | Subject taxonomy ID(s) seperated by `;` ([[more information|Taxonomic Workflows]]) | `1.9.2` |
-| `lcaid`¹         | Lowest common ancestor name ([[more info|Taxonomic Workflows]]) | `1.9.2` |
-| `lcataxid`¹      | Lowest common ancestor taxonomy ID ([[more information|Taxonomic Workflows]]) | `1.9.2` |
+| `staxids`        | Subject taxonomy ID(s) seperated by `;` ([[Taxonomic Workflows]]) | `1.9.2` |
+| `lcaid`¹         | Lowest common ancestor name ([[Taxonomic Workflows]]) | `1.9.2` |
+| `lcataxid`¹      | Lowest common ancestor taxonomy ID ([[Taxonomic Workflows]]) | `1.9.2` |
 
 ¹ Not part of NCBI Blast.
