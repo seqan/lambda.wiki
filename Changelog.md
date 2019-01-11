@@ -1,3 +1,7 @@
+## Version 2.0.0 [2019/01-11] *stable*
+
+This is the 2.0 stable release of lambda. It is identical to 1.9.5. The on-disk format is guaranteed to be preserved and all command line options and internal parameter will remain fixed, unless there are bugs.
+
 ## Version 1.9.5 [2018/05/30]  *experimental*
 
 ### bug fixes
