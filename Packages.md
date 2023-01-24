@@ -2,13 +2,13 @@ If for some reason none of the following binaries work, you can [build Lambda fr
 
 # Downstream packages
 
-On the following operating systems there are distribution packages of Lambda that you can install as the root user or ask your administrator to install:
+On the following operating systems, there are distribution packages of Lambda that you can install as the root user or ask your administrator to install:
 
 Distribution | package name | command to install
 -------------|--------------|-------------------
-Ubuntu, Debian, MINT, Devuan... | lambda-align | `sudo apt install lambda-align`
+Ubuntu, Debian, MINT, Devuan... | lambda-align2 | `sudo apt install lambda-align2`
 
-*Please check if the downstream version is up to date and use an upstream package instead if it is newer!*
+*Please check if the downstream version is up-to-date and use an upstream package instead if it is newer!*
 
 # Upstream packages
 
@@ -26,8 +26,8 @@ lambda-$VERSION-$OS-$ARCH.$EXT
 variable   | explanation
 -----------|-----------
 `$VERSION` | usually just take the newest one! Some releases are marked as pre-releases, though, so if you want to be on the safe side, take the "Latest release"
-`$OS` | one of `Linux`, `FreeBSD` and `Mac`. Pick you operating system :)
-`$ARCH` | one of `x86_64_avx2`, `x86_64_sse4` and `x86_64`. If you have a very new processor, try the `_avx2` package, otherwise use the `_sse4` package. In case that also doesn't work, take the general 64bit package (`x86_64`).
+`$OS` | one of `Linux`, `FreeBSD` and `Darwin` (== `macOS`). Pick your operating system :)
+`$ARCH` | `x86_64` (other platforms are currently not supported)
 `$EXT` | *see below*
 
 
