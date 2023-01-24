@@ -8,6 +8,8 @@ Distribution | package name | command to install
 -------------|--------------|-------------------
 Ubuntu, Debian, MINT, Devuan... | lambda-align2 | `sudo apt install lambda-align2`
 
+Lambda1 is available is `lambda-align`.
+
 *Please check if the downstream version is up-to-date and use an upstream package instead if it is newer!*
 
 # Upstream packages
