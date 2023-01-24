@@ -1,7 +1,3 @@
-```diff
-- THIS PAGE IS STILL UNDER CONSTRUCTION AS lambda2 IS NOT YET RELEASED
-```
-
 This guide covers the most important differences between LAMBDA (all versions `< 1.9.0`) and lambda2 (all versions `>= 1.9.0`).
 
 ## Command line interface (general) (since 1.9.4)
@@ -20,7 +16,7 @@ Some options have disappeared, e.g. `-p/--program` and for some options the shor
 
 ## Databases and Indexes
 
-  1. Lambda now stores it's index files in a separate folder instead of cluttering the directory where your original `.fasta` file was. These folders have a `.lambda` extension, but are regular folders that just contain the different data files needed. This means it is also easy to create different index folders from the same original `.fasta` file.
+  1. Lambda now stores its index files in a separate folder instead of cluttering the directory where your original `.fasta` file was. These folders have a `.lambda` extension, but are regular folders that just contain the different data files needed. This means it is also easy to create different index folders from the same original `.fasta` file.
 
   2. The option has been renamed from `-d` to `-i`! This is because `-d` is still the option for the **input** of the lambda_indexer.
 
