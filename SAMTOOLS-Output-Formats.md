@@ -1,4 +1,4 @@
-Since version 0.9.2 Lambda also supports the SAM and BAM formats (`.sam` and `.bam`). Since SAM and BAM are originally not designed for local alignments, especially of protein sequences, this document describes Lambda's implementation of the standard.
+Since SAM and BAM are originally not designed for local alignments, especially of protein sequences, this document describes Lambda's implementation of the standard.
 
 Please see the [official specification](https://samtools.github.io/hts-specs/SAMv1.pdf) if some of the terms used here are not clear to you.
 
@@ -19,37 +19,37 @@ Please see the [official specification](https://samtools.github.io/hts-specs/SAM
 
 ### Sequence strings
 
-Following the recommendations of the specification the **SEQ** field is only written, if it is different from the previous line's **SEQ** field. This can be changed via Lambda's command line parameter ``--sam-bam-seq`` which can be set to ``always`` or ``never`` (the latter saves more space). This behaviour also applies to the `ZQ` tag defined below.
+Following the recommendations of the specification the **SEQ** field is only written, if it is different from the previous line's **SEQ** field. This can be changed via Lambda's command line parameter ``--sam-bam-seq`` which can be set to ``always`` or ``never`` (the latter saves more space). This behaviour also applies to the `qs` tag defined below.
 
 ### Clipping
 
-Via the ``--sam-bam-clip`` parameter you can chose between `hard`-clipping and `soft`-clipping. Soft-clipping will result in full sequences in the **SEQ** and `ZQ` fields while hard-clipping will only show the locally matching part. Depending on that the CIGAR strings will also contain `H` or `S` characters.  Hard-clipping is the default, because it takes up less space.
+Via the ``--sam-bam-clip`` parameter you can chose between `hard`-clipping and `soft`-clipping. Soft-clipping will result in full sequences in the **SEQ** and `qs` fields while hard-clipping will only show the locally matching part. Depending on that the CIGAR strings will also contain `H` or `S` characters.  Hard-clipping is the default, because it takes up less space.
 
-Please be aware that if the query sequence is translated, those DNA positions that are lost because frame-shifts or incomplete frames (at the end of a sequence) **are always hard-clipped**. These positions are also not represented in the protein cigar (see the `ZQ` tag below).
+Please be aware that if the query sequence is translated, those DNA positions that are lost because frame-shifts or incomplete frames (at the end of a sequence) **are always hard-clipped**. These positions are also not represented in the protein cigar (see the `qs` tag below).
 
 ## Optional tags
 
-| tag <br/> (lambda) | tag <br/> (lambda2)  | description                                   |
-|:----:|:----:|-----------------------------------------------------------------------------|
-|      |      | ***official***                                                              |
-| `AS` | `AS` | bit score                                                                   |
-| `OC` | `OC` | query protein cigar (`*` for BLASTN)                                        |
-| `NM` | `NM` | edit distance (in protein space unless BLASTN)                              |
-| `IH` | `IH` | number of matches this query has                                            |
-|      |      | ***regarding the alignment***                                               |
-| `ZE` | `ae` | expect value                                                                |
-| `ZR` | `ar` | raw score                                                                   |
-| `ZI` | `ai` | % identity (in protein space unless BLASTN)                                 |
-| `ZP` | `ap` | % positive (in protein space unless BLASTN)                                 |
-|      |      | ***regarding the query sequence***                                          |
-| `ZF` | `qf` | query frame                                                                 |
-| `ZQ` | `qs` | query protein sequence (`*` for BLASTN)                                     |
-|      |      | ***regarding the subject sequence***                                        |
-| `YF` | `sf` | subject frame                                                               |
-| n/a  | `st` | subject taxonomy ID(s) separated by `;` ([[more info|Taxonomic Workflows]]) |
-|      |      | ***regarding all matches of this query***                                   |
-| n/a  | `ls` | lowest common ancestor scientific name ([[more info|Taxonomic Workflows]])  |
-| n/a  | `lt` | lowest common ancestor taxonomy id ([[more info|Taxonomic Workflows]])      |
+| tag  | description                                   |
+|:----:|-----------------------------------------------------------------------------|
+|      | ***official***                                                              |
+| `AS` | bit score                                                                   |
+| `OC` | query protein cigar (`*` for BLASTN)                                        |
+| `NM` | edit distance (in protein space unless BLASTN)                              |
+| `IH` | number of matches this query has                                            |
+|      | ***regarding the alignment***                                               |
+| `ae` | expect value                                                                |
+| `ar` | raw score                                                                   |
+| `ai` | % identity (in protein space unless BLASTN)                                 |
+| `ap` | % positive (in protein space unless BLASTN)                                 |
+|      | ***regarding the query sequence***                                          |
+| `qf` | query frame                                                                 |
+| `qs` | query protein sequence (`*` for BLASTN)                                     |
+|      | ***regarding the subject sequence***                                        |
+| `sf` | subject frame                                                               |
+| `st` | subject taxonomy ID(s) separated by `;` (see [[Taxonomic Workflows]]) |
+|      | ***regarding all matches of this query***                                   |
+| `ls` | lowest common ancestor scientific name (see [[Taxonomic Workflows]])  |
+| `lt` | lowest common ancestor taxonomy id (see [[Taxonomic Workflows]])      |
 
 These tags can be specified with the command line argument `--sam-bam-tags`. If you would like to see any other tags supported, please don't hesitate to contact us.
 
