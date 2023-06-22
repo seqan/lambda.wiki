@@ -2,7 +2,8 @@ Welcome to the Lambda documention!
 
 ### About
   * [[Frequently Asked Questions]] and answers!
-  * The [[most important changes|LAMBDA → lambda2 guide]] between the first version of Lambda (`0.9.*` – `1.0.*`) and lambda2 (`≥ 1.9.0`).
+  * The [[most important changes|lambda2 guide]] between lambda1 (`0.9.0` – `1.1`) and lambda2 (`1.9.0` – `2.0.1`).
+  * The [[most important changes|lambda3 guide]] between lambda2 (`1.9.0` – `2.0.1`) and lambda3 (>= `3.0.0`).
   * The full [[Changelog]] of all versions.
   * The [[Privacy]] policy.
 
