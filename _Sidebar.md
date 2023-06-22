@@ -2,7 +2,8 @@
 
 ### About
   * [[FAQ|Frequently Asked Questions]]
-  * [[Changes for version 2|LAMBDA → lambda2 guide]]
+  * [[lambda1 → lambda2|lambda2 guide]]
+  * [[lambda2 → lambda3|lambda3 guide]]
   * [[Full Changelog| Changelog]]
   * [[Privacy]]
 
