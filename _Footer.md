@@ -1,4 +1,4 @@
 
 ***
 
-If anything is unclear, don't hesitate to [contact to me](mailto:hannes.hauswedell(AT)fu-berlin.de).
+If anything is unclear, don't hesitate to [contact to me](mailto:h2(æð)fsfe.org).
