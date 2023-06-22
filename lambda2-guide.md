@@ -1,4 +1,4 @@
-This guide covers the most important differences between LAMBDA (all versions `< 1.9.0`) and lambda2 (all versions `>= 1.9.0`).
+This guide covers the most important differences between lambda1 (0.9 - 1.1) and lambda2 (1.9 - 2.0.1).
 
 ## Command line interface (general) (since 1.9.4)
 
