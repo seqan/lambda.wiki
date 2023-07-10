@@ -2,9 +2,9 @@
 
 Lambda has three modes:
 
-1. protein mode: all searches in protein databases (Uniprot, Uniref, …). Query sequences can be protein or DNA/RNA (WGS, WES, …). This covers the Blast programs BlastP, BlastX, TBlastN and TBlastX.
-2. nucleotide mode: searches of regular DNA/RNA sequences in DNA databases. This covers the Blast programs BlastN and Megablast.
-3. bisulfite mode: searches of bisulfite treated reads in DNA databases.
+1. **protein mode:** all searches in protein databases (Uniprot, Uniref, …). Query sequences can be protein or DNA/RNA (WGS, WES, …). This covers the Blast programs BlastP, BlastX, TBlastN and TBlastX.
+2. **nucleotide mode:** searches of regular DNA/RNA sequences in DNA databases. This covers the Blast programs BlastN and Megablast.
+3. **bisulfite mode:** searches of bisulfite treated reads in DNA databases.
 
 ### What types of read data are supported?
 
@@ -16,7 +16,7 @@ This depends on the dataset, the number of query sequences and the size of the d
 
 ### What kind of sensitivity can I expect compared NCBI Blast?
 
-The default profile should achieve 95-99% of the sensitivity, but this also depends on highly on the dataset. We recommend testing with a small sub-sample if the sensitive is absolutely crucial to you.
+The default profile should achieve 95-99% of the sensitivity, but this also depends on highly on the dataset. We recommend testing with a small test sample if maximal sensitivity is crucial to you.
 
 ### What are the system requirement of Lambda?
 
