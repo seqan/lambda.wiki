@@ -5,7 +5,7 @@ This guide covers the most important differences between lambda2 (1.9 - 2.0.1) a
 The command line interface is mostly unchanged from the lambda2 branch. However, some adcanced options have been removed, and several new options have been added.
 
 * Added the bisulfite sub-programs (`lambda3 mkindexbs` and `lambda3 searchbs`).
-* A `--bit-score VALUE` option was added which can be used additionally e-value option. To ignore the e-value when using a bit-score threshold, set `--e-value -1`.
+* A `--bit-score VALUE` option was added which can be used additionally to the e-value option. To ignore the e-value when using a bit-score threshold, set `--e-value -1`.
 * Different presets/profiles are available with `--profile fast` and `--profile sensitive`.
 
 See the `--advanced-help` page for details.
