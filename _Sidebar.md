@@ -5,7 +5,6 @@
   * [[lambda1 → lambda2|lambda2 guide]]
   * [[lambda2 → lambda3|lambda3 guide]]
   * [[Full Changelog| Changelog]]
-  * [[Privacy]]
 
 ### Install Guide
   * [[Packages]]
