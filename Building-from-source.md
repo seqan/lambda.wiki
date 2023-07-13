@@ -23,7 +23,7 @@ Alternatively, you can download a tarball from the [releases](https://github.com
 ### Build requirements
 
   - **operating systems:** Linux, FreeBSD, macOS
-  - **CPUs:** x86_64 with SSE4
+  - **CPUs:** x86_64 with SSE4 and POPCNT
   - **compilers:** `GCC ≥ 11` (no other compiler is supported!)
   - **cmake** ≥ 3.10.0
 
