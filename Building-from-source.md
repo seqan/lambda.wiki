@@ -9,7 +9,7 @@ This is an overview of the main versions of Lambda:
 | https://github.com/seqan/lambda  | lambda1         | deprecated                              |
 | https://github.com/h-2/seqan     | feature/lambda  | initially published; deprecated         |
 
-Only lambda3 and lambda2 are supported and below instructions will not work for older versions.
+Only lambda3 and lambda2 are supported and the instructions below will not work for older versions.
 
 ### Getting the source
 
@@ -51,6 +51,7 @@ If your most recent version of GCC is not the default, you have to specify the p
 NAME                          | description   | default |
 ------------------------------|---------------|---------|
 LAMBDA_STATIC_BUILD           | Activate to include all libs in the binary. This will result in a bigger binary but in return work on different *software* than the one you are building from (e.g. compiler and OS version). | off
+LAMBDA_WITH_BIFM              | Activate codepaths for creating/reading bidirectional FM indexes. | off
 
 ### Build options (lambda2)
 
