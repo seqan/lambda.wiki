@@ -6,7 +6,7 @@ This page contains links to databases that are pre-formatted for use with Lambda
 * **Tax**onomy information is included in some of the indexes, see [[Taxonomic Workflows]] for more information.
 * **Memory usage** during search is usually `Unpacked Size + size-of-query-file ± 10%`. The memory usage during the creation of the indexes was higher, around `2.5 * Unpacked Size`.
 
-## Protein databases with taxonomy
+## Protein databases
 
 Database       | Log |    Date    | Tax | Download Size |
 ---------------|-----|------------|:---:|--------------:|
