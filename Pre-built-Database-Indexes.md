@@ -2,12 +2,27 @@ This page contains links to databases that are pre-formatted for use with Lambda
 
 ## lambda3 branch
 
-TODO
+### Protein databases with taxonomy
+
+Database       |    Date    | Tax | Download Size |
+---------------|------------|:---:|--------------:|
+[⇩ Uniref90](      http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda3/gen_0/uniref90_20230713.lba.gz)       | 20230713   | ☑ | 145GB |
+[⇩ Uniref50](      http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda3/gen_0/uniref50_20230713.lba.gz)       | 20230713   | ☑ |  44GB |
+[⇩ Uniprot Sprot]( http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda3/gen_0/uniprot_sprot_20230713.lba.gz)  | 20230713   | ☑ | 0.4GB |
+
+### Databases used to test lambda3
+
+Database       |    Date    | Tax | Download Size | Domain |
+---------------|------------|:---:|--------------:|--------|
+[⇩ Uniref50](      http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda3/gen_0/publication/uniref50_20220525.lba.gz)       | 20220525   | ☐ |  38GB | Protein |
+[⇩ Human microbiome project]( http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda3/gen_0/publication/human_microbiome_project_20220607_nucl.lba.gz)  | 20220607   | ☐ | 12GB | Nucleotide |
+[⇩ Human microbiome project]( http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda3/gen_0/publication/human_microbiome_project_20220607_bisulfite.lba.gz)  | 20220607   | ☐ | 20GB | Bisulfite |
+[⇩ Human microbiome project (+ mm10 + hg19)]( http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda3/gen_0/publication/hg19_mm10_human_microbiome_project_20220607_bisulfite.lba.gz)  | 20220607   | ☐ | 39GB | Bisulfite |
+[⇩ Fungi genomes]( http://ftp.imp.fu-berlin.de/pub/lambda/index/lambda3/gen_0/publication/genbank_complete_fungi_genomes_20220607_bisulfite.lba.gz)  | 20220607   | ☐ | 15GB | Bisulfite |
 
 * **Unpacking** the file after download is **not required**; you can use it as-is. However, unzipped files load slightly faster during search.
 * **Tax**onomy information is included in some of the indexes, see [[Taxonomic Workflows]] for more information.
 * **Memory usage** during search is usually `Unpacked Size + size-of-query-file ± 10%`. The memory usage during the creation of the indexes was higher, around `2.5 * Unpacked Size`.
-
 
 ## lambda2 branch (1.9.3 - 2.0.1)
 
