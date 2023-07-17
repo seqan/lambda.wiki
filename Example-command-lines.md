@@ -1,7 +1,7 @@
 ## Simple BlastX-like run
 
 1. Download pre-formatted UniprotSprot from [[Pre-built-Database-Indexes]] and unpack.
-1. Select your query file or take [this example](ftp://ftp.imp.fu-berlin.de/pub/lambda/CAMI_plant_associated_sample0_10Mb.fasta).
+1. Select your query file or take [this example](http://ftp.imp.fu-berlin.de/pub/lambda/CAMI_plant_associated_sample0_10Mb.fasta).
 1. Run `bin/lambda3 -q /path/to/CAMI_plant_associated_sample0_10Mb.fasta -d /path/to/uniprot_sprot_20230713.lba.gz`
 
 You will see something like this:
