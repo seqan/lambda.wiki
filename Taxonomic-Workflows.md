@@ -8,7 +8,7 @@ You only need to do this once:
 
 1. Make sure your subject sequences contain **accession numbers**; GIs are not supported. The following accession numbers are automatically detected and extracted from fasta/fastq headers:
     * UniProt ([more information](http://www.uniprot.org/help/accession_numbers))
-    * NCBI nucl, NCBI prot, NCBI wgs and NCBI mga ([more information](https://www.ncbi.nlm.nih.gov/Sequin/acc.html))
+    * NCBI nucl, NCBI prot, NCBI wgs and NCBI mga ([more information](https://www.ncbi.nlm.nih.gov/genbank/acc_prefix/))
     * Refseq ([more information](https://www.ncbi.nlm.nih.gov/books/NBK21091/table/ch18.T.refseq_accession_numbers_and_mole/?report=objectonly)) *(supported since `lambda-1.9.3`)*
     * UniParc *(supported since `lambda-1.9.3`)*
 1. Download a mapping file from the [NCBI](https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/accession2taxid/) (make sure it's the correct one) or from [UniProt](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/idmapping/idmapping.dat.gz) *(UniProt supported since `lambda-1.9.3`)*.
