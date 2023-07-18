@@ -1,3 +1,23 @@
+## Version 2.0.1 [2023/07/18]
+
+### features
+
+  - use `--bit-score` in addition to or instead of `--e-value`
+
+### bug fixes
+
+  - fix 32bit builds
+  - bug in BLASTN evalue calculation (slightly changed values)
+  - various typos and documentation fixes
+  - fix dispatcher script on macOS
+
+### compatibility
+
+  - the command line interface is identical to `lambda >= 1.9.4`
+  - the on-disk index format is compatible to `lambda >= 1.9.3`
+  - requires `seqan >= 2.3.1`; binary packages based on `seqan-2.4.0`
+  - compatible with C++17 if used with `seqan >= 2.4.0`
+
 ## Version 2.0.0 [2019/01/11] *stable*
 
 This is the 2.0 stable release of lambda. It is identical to 1.9.5. The on-disk format is guaranteed to be preserved and all command line options and internal parameter will remain fixed, unless there are bugs.
