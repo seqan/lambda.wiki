@@ -12,7 +12,7 @@ Welcome to the Lambda documention!
 
 ### Usage Guide
   * [[Examples|Example command lines]] to get you started with Lambda.
-  * [[Pre-built indexes|Pre-built database indexes]] of popular databases.
+  * [[Pre-built indexes|Pre‐built database indexes]] of popular databases.
   * [[Output Format|Output Formats]] documentation and tuning guide.
     * [[BLAST|BLAST Output Formats]]
     * [[SAMTOOLS|SAMTOOLS Output Formats]]
