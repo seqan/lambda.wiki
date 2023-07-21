@@ -12,7 +12,7 @@
 
 ### Usage Guide
   * [[Examples|Example command lines]]
-  * [[Indexes|Pre-built database indexes]]
+  * [[Indexes|Pre-built Database Indexes]]
   * [[Output Formats]]
     * [[BLAST|BLAST Output Formats]]
     * [[SAMTOOLS|SAMTOOLS Output Formats]]
