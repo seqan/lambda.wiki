@@ -1,3 +1,28 @@
+## Version 3.0.0 [2023/07/25]
+
+### Features
+
+  - New program mode for searching bisulphite data.
+  - The nucleotide mode has received much more testing and optimisation.
+  - Huge overhaul of the algorithm; Lambda3 is up to 3x faster than Lambda2 and uses less memory.
+  - Use `--profile fast` or `--profile sensitive` to select finetuned parameter combinations that are faster or more sensitive than the default.
+
+### Compatibility
+
+  - The command line interface is very similar to Lambda2's, but some options have been added and some removed.
+  - The on-disk format of the index has changed. You need to recreate your index files or download new ones from the wiki. Indexes are now single files and may be used in compressed state.
+  - GCC-11 or later and `-std=c++20` is required to build.
+  - Requires 64bit Intel or AMD CPU with `SSE4` and `POPCNT` instructions.
+
+### Dependencies
+  - [SeqAn](https://github.com/seqan/seqan) 2.4.1; SeqAn3 is not used anymore
+  - [BioC++ Core](https://github.com/biocpp/biocpp-core/) 0.7.1
+  - [BioC++ IO](https://github.com/biocpp/biocpp-io)
+  - [Cereal](https://github.com/USCiLab/cereal) 1.3.2
+  - [ShargParser](https://github.com/seqan/sharg-parser/)-1.0.0
+  - [fmindex-collection](https://github.com/SGSSGene/fmindex-collection)
+  - all of these requirements are only required at build-time.
+
 ## Version 2.0.1 [2023/07/18]
 
 ### features
