@@ -1,7 +1,7 @@
-The latest published version of lambda can be found here:<br>
+The latest published version of Lambda can be found here:<br>
 https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btae097/7629128?rss=1&login=false
 
-The specific revision of Lambda used in the benchmarks is:<br>
+The specific version of Lambda used in the benchmarks is:<br>
 https://github.com/seqan/lambda/commit/d995cb5d99990943622bb8149ba52cdaf9c0eb76
 
 
