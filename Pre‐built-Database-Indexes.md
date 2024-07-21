@@ -2,9 +2,9 @@ This page contains links to databases that are pre-formatted for use with Lambda
 
 # lambda3 branch
 
-* **Unpacking** the file after download is **not required**; you can use it as-is. However, unzipped files load slightly faster during search.
-* **Tax**onomy information is included in some of the indexes, see [[Taxonomic Workflows]] for more information.
-* **Memory usage** during search is usually `Unpacked Size + size-of-query-file ± 10%`. The memory usage during the creation of the indexes was higher, around `2.5 * Unpacked Size`.
+* **Unpacking** the file after download is **not required**; you can use it as-is. However, unzipped files may load slightly faster during search (this depends on disk vs CPU speed).
+* **Tax**onomy information is included in some indexes, see [[Taxonomic Workflows]] for more information.
+* **Memory usage** during search is usually `Unpacked Size + size-of-query-file ± 10%`. The memory usage during the creation of the indexes was higher, around `10x input size`.
 
 ## Protein databases
 
