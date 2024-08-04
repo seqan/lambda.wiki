@@ -1,3 +1,26 @@
+## Version 3.1.0 [2024/08/04]
+
+### Features
+
+  - Two new profiles: `pairs-default` and `pairs-sensitive` that are useful in combination with higher `--num-matches`. [6cd1d33](https://github.com/seqan/lambda/commit/6cd1d330180893a07c038f5a8ce1270ffbf89513)
+  - Improvements to the core algorithm. [40b49a0](https://github.com/seqan/lambda/commit/40b49a0b64e257636f6ad4471c352569a9395bcc)
+
+### Notable bug fixes
+
+  - In edge cases, the alignment coordinates may have been calculated wrongly. [f1ebc9a](https://github.com/seqan/lambda/commit/f1ebc9ac5a888fba39a3d127b5840043c28353ba)
+  - Proper exception handling. [aad68eb](https://github.com/seqan/lambda/commit/aad68eb1c06b5d8060e47b6aaef451a09d7ed660)
+  - Accept `.fna` and `.faa` as extensions for FASTA files. [05262cd](https://github.com/seqan/lambda/commit/05262cd738629067922520ac7225a765d42dc846)
+
+### Compatibility
+
+  - The command line interface is compatible to 3.0.0.
+  - The on-disk format is compatible to 3.0.0.
+  - The output generated for most input files has changed slightly since 3.0.0.
+
+### Dependencies
+  - same as for 3.0.0
+
+
 ## Version 3.0.0 [2023/07/25]
 
 ### Features
