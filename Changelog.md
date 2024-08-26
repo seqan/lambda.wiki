@@ -1,4 +1,6 @@
-## Version 3.1.0 [2024/08/04]
+## Version 3.1.0 [2024/08/26]
+
+This is the version used in https://doi.org/10.1093/bioinformatics/btae097
 
 ### Features
 
